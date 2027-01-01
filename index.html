@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>《外科学（一）》多巴胺精编学习笔记（精华二创·全13讲合集）</title>
+<title>《外科学（一）》多巴胺精编学习笔记（精华二创·全14讲含【背诵】）</title>
 <style>
 :root {
   --bg-canvas: #FFFDF7;
@@ -1127,18 +1127,228 @@ body.view-all-mode .chap-footer-nav { display: none; }
 .ttsx-card {
   padding: 22px 24px;
 }
+
+
+/* ==================== 【背诵】 Dopamine Highlight System ==================== */
+.recite-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 9px;
+  margin-left: 7px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #F43F5E 0%, #F97316 100%);
+  color: #FFFFFF !important;
+  font-size: 11.8px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  line-height: 1.45;
+  vertical-align: middle;
+  box-shadow: 0 2px 8px rgba(244, 63, 94, 0.28);
+  white-space: nowrap;
+  user-select: text !important;
+}
+.recite-head .recite-badge {
+  margin-left: 0;
+}
+.toc-recite-pill {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: #FFE4E6;
+  color: #BE123C;
+  border: 1px solid #FDA4AF;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1.5;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.acc-recite-badge {
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #FFF1F2;
+  color: #E11D48;
+  border: 1px solid #FECDD3;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.recite-box {
+  background: linear-gradient(135deg, #FFFDF2 0%, #FFF5F6 100%);
+  border: 1.8px solid #FDBA74;
+  border-left: 5px solid #F43F5E;
+  border-radius: 15px;
+  padding: 15px 19px 14px 19px;
+  margin: 14px 0 18px 0;
+  box-shadow: 0 5px 18px rgba(244, 63, 94, 0.085);
+  scroll-margin-top: 76px;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+.recite-box.recite-flash {
+  box-shadow: 0 0 0 4px rgba(244, 63, 94, 0.32), 0 8px 24px rgba(244, 63, 94, 0.18);
+  transform: translateY(-1px);
+}
+.recite-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 5px;
+}
+.recite-type {
+  display: inline-block;
+  padding: 1.5px 8px;
+  border-radius: 999px;
+  background: #FEF3C7;
+  color: #B45309;
+  border: 1px solid #FCD34D;
+  font-size: 11.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.recite-title {
+  font-size: 15.6px;
+  font-weight: 800;
+  color: #881337;
+  line-height: 1.42;
+}
+.recite-src {
+  margin-left: auto;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #FFF1F2;
+  color: #BE123C;
+  border: 1px solid #FECDD3;
+  white-space: nowrap;
+}
+.recite-subsrc {
+  font-size: 12px;
+  color: #9A3412;
+  margin-bottom: 9px;
+  padding-bottom: 7px;
+  border-bottom: 1px dashed rgba(244, 63, 94, 0.24);
+}
+.recite-box .sub-points {
+  border-left: 2.8px solid #FDA4AF !important;
+  margin: 4px 0 2px 2px !important;
+  padding: 2px 0 2px 13px !important;
+}
+.recite-box .sub-item {
+  margin: 6px 0 !important;
+  line-height: 1.76;
+  color: #1E293B;
+}
+.recite-pt-lead {
+  font-weight: 800;
+  color: #9F1239;
+}
+.recite-box strong {
+  background: linear-gradient(transparent 56%, #FDE68A 56%, #FDE68A 94%, transparent 94%);
+  color: #0F172A;
+  padding: 0 2px;
+  border-radius: 3px;
+}
+
+/* Topbar 「只看【背诵】」 Button */
+.btn-recite-only {
+  border-color: #FDA4AF;
+  color: #BE123C;
+  background: #FFF1F2;
+  font-weight: 700;
+}
+.btn-recite-only:hover {
+  background: #FFE4E6;
+  color: #9F1239;
+  border-color: #F43F5E;
+}
+.btn-recite-only.active {
+  background: linear-gradient(135deg, #F43F5E, #F59E0B);
+  color: #FFFFFF !important;
+  border-color: transparent;
+  box-shadow: 0 4px 12px rgba(244, 63, 94, 0.30);
+}
+
+/* 「只看【背诵】」 Sprint Mode Visibility Rules */
+.recite-empty-banner {
+  display: none;
+  margin: 14px 0;
+  padding: 16px 20px;
+  border-radius: 14px;
+  background: #FFFBEB;
+  border: 1.5px dashed #FCD34D;
+  color: #92400E;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.65;
+}
+body.recite-only-mode .ttsx-overview {
+  display: none !important;
+}
+body.recite-only-mode .ttsx-summary:not([data-has-recite="true"]) {
+  display: none !important;
+}
+body.recite-only-mode .note-body > *:not([data-has-recite="true"]):not([data-recite="true"]):not(.recite-empty-banner) {
+  display: none !important;
+}
+body.recite-only-mode .ttsx-summary[data-has-recite="true"] .ttsx-body > *:not([data-has-recite="true"]):not([data-recite="true"]) {
+  display: none !important;
+}
+body.recite-only-mode .recite-empty-banner {
+  display: block !important;
+}
+body.recite-only-mode .hero-banner::before {
+  content: "背诵冲刺模式已开启 · 仅显示历年大题与名解【背诵】要点";
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 3px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #BE123C;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* Chapter 14 Master Jump Index Table */
+.recite-jump-link {
+  color: #BE123C;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1.5px dashed #FDA4AF;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.recite-jump-link:hover {
+  color: #EA580C;
+  border-bottom-color: #EA580C;
+}
+.recite-chap-pill {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 11.8px;
+  font-weight: 700;
+  white-space: nowrap;
+}
 </style>
 </head>
 <body data-theme="sky">
 <header class="topbar">
   <div class="topbar-left">
     <button id="btn-toggle-sidebar" class="btn btn-sidebar-toggle" type="button" aria-label="展开或收起目录" aria-expanded="true">☰ 目录</button>
-    <span class="brand-pill">外科学（一）· 精华二创全13讲</span>
+    <span class="brand-pill">外科学（一）· 全14讲含【背诵】</span>
     <div class="mode-switch" role="group" aria-label="阅读模式">
       <button id="btn-mode-single" class="mode-btn active" type="button">按章阅读</button>
       <button id="btn-mode-all" class="mode-btn" type="button">全书连读</button>
     </div>
     <button id="btn-cloze" class="btn btn-cloze" type="button">背诵遮罩：关</button>
+    <button id="btn-recite-only" class="btn btn-recite-only" type="button" aria-pressed="false">只看【背诵】：关</button>
     <button id="btn-reveal-all" class="btn" type="button" style="display:none;">全部显示</button>
   </div>
   <div class="topbar-right">
@@ -1160,8 +1370,8 @@ body.view-all-mode .chap-footer-nav { display: none; }
     <div class="sidebar-head">
       <div class="sidebar-head-top">
         <div class="progress-row">
-          <span id="progress-text">已复习 0 / 13 章</span>
-          <span>125 节 · 135 图</span>
+          <span id="progress-text">已复习 0 / 14 章</span>
+          <span>131 节 · 135 图 · 42 背诵</span>
         </div>
         <button id="btn-close-sidebar" class="sidebar-close-btn" type="button" title="收起目录" aria-label="收起目录">×</button>
       </div>
@@ -1175,6 +1385,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
           <div class="acc-head">
             <span class="acc-dot"></span>
             <span class="acc-title">01 体液与酸碱失调</span>
+            <span class="acc-recite-badge">背诵11</span>
             <span class="acc-badge">4图</span>
             <button type="button" class="done-btn" data-chap="01" title="标记本章已复习">✓</button>
             <span class="acc-chev">▶</span>
@@ -1183,14 +1394,14 @@ body.view-all-mode .chap-footer-nav { display: none; }
             <a class="toc-link toc-major" href="#ch01-sec-ttsx-overview" data-target="ch01-sec-ttsx-overview" data-chapter="01">本章脉络梳理（天天师兄）</a>
 <a class="toc-link toc-major" href="#ch01-sec-1" data-target="ch01-sec-1" data-chapter="01">一、正常体液分布、电解质组成与平衡调节</a>
 <a class="toc-link toc-major" href="#ch01-sec-2" data-target="ch01-sec-2" data-chapter="01">二、低渗性脱水（低容量性低钠血症）</a>
-<a class="toc-link toc-major" href="#ch01-sec-3" data-target="ch01-sec-3" data-chapter="01">三、高渗性脱水与等渗性脱水（含三型脱水鉴别）</a>
-<a class="toc-link toc-major" href="#ch01-sec-4" data-target="ch01-sec-4" data-chapter="01">四、水中毒与水肿</a>
-<a class="toc-link toc-major" href="#ch01-sec-5" data-target="ch01-sec-5" data-chapter="01">五、低钾血症与心肌电生理/心电图机制</a>
-<a class="toc-link toc-major" href="#ch01-sec-6" data-target="ch01-sec-6" data-chapter="01">六、高钾血症（急救四步法与钾-酸碱双向耦合）</a>
+<a class="toc-link toc-major" href="#ch01-sec-3" data-target="ch01-sec-3" data-chapter="01">三、高渗性脱水与等渗性脱水（含三型脱水鉴别）<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch01-sec-4" data-target="ch01-sec-4" data-chapter="01">四、水中毒与水肿<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch01-sec-5" data-target="ch01-sec-5" data-chapter="01">五、低钾血症与心肌电生理/心电图机制<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch01-sec-6" data-target="ch01-sec-6" data-chapter="01">六、高钾血症（急救四步法与钾-酸碱双向耦合）<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch01-sec-7" data-target="ch01-sec-7" data-chapter="01">七、钙代谢紊乱</a>
-<a class="toc-link toc-major" href="#ch01-sec-8" data-target="ch01-sec-8" data-chapter="01">八、酸碱平衡调节机制与血气分析判读基础</a>
-<a class="toc-link toc-major" href="#ch01-sec-9" data-target="ch01-sec-9" data-chapter="01">九、代谢性酸中毒与代谢性碱中毒</a>
-<a class="toc-link toc-major" href="#ch01-sec-ttsx-summary" data-target="ch01-sec-ttsx-summary" data-chapter="01">本章串讲与速记总结（天天师兄）</a>
+<a class="toc-link toc-major" href="#ch01-sec-8" data-target="ch01-sec-8" data-chapter="01">八、酸碱平衡调节机制与血气分析判读基础<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch01-sec-9" data-target="ch01-sec-9" data-chapter="01">九、代谢性酸中毒与代谢性碱中毒<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch01-sec-ttsx-summary" data-target="ch01-sec-ttsx-summary" data-chapter="01">本章串讲与速记总结（天天师兄）<span class="toc-recite-pill">【背诵】</span></a>
           </div>
         </div>
         <div class="acc-chap" data-chapter="02" data-title="02 外科休克"
@@ -1198,19 +1409,20 @@ body.view-all-mode .chap-footer-nav { display: none; }
           <div class="acc-head">
             <span class="acc-dot"></span>
             <span class="acc-title">02 外科休克</span>
+            <span class="acc-recite-badge">背诵9</span>
             <span class="acc-badge">8图</span>
             <button type="button" class="done-btn" data-chap="02" title="标记本章已复习">✓</button>
             <span class="acc-chev">▶</span>
           </div>
           <div class="acc-body">
             <a class="toc-link toc-major" href="#ch02-sec-ttsx-overview" data-target="ch02-sec-ttsx-overview" data-chapter="02">本章脉络梳理（天天师兄）</a>
-<a class="toc-link toc-major" href="#ch02-sec-1" data-target="ch02-sec-1" data-chapter="02">一、休克的概念、本质与分类</a>
+<a class="toc-link toc-major" href="#ch02-sec-1" data-target="ch02-sec-1" data-chapter="02">一、休克的概念、本质与分类<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch02-sec-2" data-target="ch02-sec-2" data-chapter="02">二、病理生理：微循环演变、代谢改变、炎症与再灌注损伤</a>
-<a class="toc-link toc-major" href="#ch02-sec-3" data-target="ch02-sec-3" data-chapter="02">三、内脏器官继发性损害与 MODS 判断标准</a>
-<a class="toc-link toc-major" href="#ch02-sec-4" data-target="ch02-sec-4" data-chapter="02">四、休克的临床表现、分度、诊断与系统监测</a>
-<a class="toc-link toc-major" href="#ch02-sec-5" data-target="ch02-sec-5" data-chapter="02">五、外科休克的一般治疗原则</a>
-<a class="toc-link toc-major" href="#ch02-sec-6" data-target="ch02-sec-6" data-chapter="02">六、低血容量性休克（失血性休克与创伤性休克）</a>
-<a class="toc-link toc-major" href="#ch02-sec-7" data-target="ch02-sec-7" data-chapter="02">七、感染性休克（SIRS、冷/暖休克与集束化治疗）</a>
+<a class="toc-link toc-major" href="#ch02-sec-3" data-target="ch02-sec-3" data-chapter="02">三、内脏器官继发性损害与 MODS 判断标准<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch02-sec-4" data-target="ch02-sec-4" data-chapter="02">四、休克的临床表现、分度、诊断与系统监测<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch02-sec-5" data-target="ch02-sec-5" data-chapter="02">五、外科休克的一般治疗原则<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch02-sec-6" data-target="ch02-sec-6" data-chapter="02">六、低血容量性休克（失血性休克与创伤性休克）<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch02-sec-7" data-target="ch02-sec-7" data-chapter="02">七、感染性休克（SIRS、冷/暖休克与集束化治疗）<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch02-sec-ttsx-summary" data-target="ch02-sec-ttsx-summary" data-chapter="02">本章串讲与速记总结（天天师兄）</a>
           </div>
         </div>
@@ -1219,6 +1431,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
           <div class="acc-head">
             <span class="acc-dot"></span>
             <span class="acc-title">03 外科感染</span>
+            
             <span class="acc-badge">9图</span>
             <button type="button" class="done-btn" data-chap="03" title="标记本章已复习">✓</button>
             <span class="acc-chev">▶</span>
@@ -1240,13 +1453,14 @@ body.view-all-mode .chap-footer-nav { display: none; }
           <div class="acc-head">
             <span class="acc-dot"></span>
             <span class="acc-title">04 创伤</span>
+            <span class="acc-recite-badge">背诵1</span>
             <span class="acc-badge">8图</span>
             <button type="button" class="done-btn" data-chap="04" title="标记本章已复习">✓</button>
             <span class="acc-chev">▶</span>
           </div>
           <div class="acc-body">
             <a class="toc-link toc-major" href="#ch04-sec-ttsx-overview" data-target="ch04-sec-ttsx-overview" data-chapter="04">本章脉络梳理（天天师兄）</a>
-<a class="toc-link toc-major" href="#ch04-sec-1" data-target="ch04-sec-1" data-chapter="04">一、创伤的概念、分类与常见损伤形态</a>
+<a class="toc-link toc-major" href="#ch04-sec-1" data-target="ch04-sec-1" data-chapter="04">一、创伤的概念、分类与常见损伤形态<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch04-sec-2" data-target="ch04-sec-2" data-chapter="04">二、各解剖部位创伤的临床识别与核心警报</a>
 <a class="toc-link toc-major" href="#ch04-sec-3" data-target="ch04-sec-3" data-chapter="04">三、创伤的病理生理与全身代谢反应</a>
 <a class="toc-link toc-major" href="#ch04-sec-4" data-target="ch04-sec-4" data-chapter="04">四、组织修复、创伤愈合类型与影响因素</a>
@@ -1262,6 +1476,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
           <div class="acc-head">
             <span class="acc-dot"></span>
             <span class="acc-title">05 烧伤</span>
+            <span class="acc-recite-badge">背诵1</span>
             <span class="acc-badge">9图</span>
             <button type="button" class="done-btn" data-chap="05" title="标记本章已复习">✓</button>
             <span class="acc-chev">▶</span>
@@ -1270,7 +1485,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
             <a class="toc-link toc-major" href="#ch05-sec-ttsx-overview" data-target="ch05-sec-ttsx-overview" data-chapter="05">本章脉络梳理（天天师兄）</a>
 <a class="toc-link toc-major" href="#ch05-sec-1" data-target="ch05-sec-1" data-chapter="05">一、烧伤概述与烧伤面积估算（中国新九分法、手掌法）</a>
 <a class="toc-link toc-major" href="#ch05-sec-2" data-target="ch05-sec-2" data-chapter="05">二、烧伤深度判断（三度四分法）与严重程度分级</a>
-<a class="toc-link toc-major" href="#ch05-sec-3" data-target="ch05-sec-3" data-chapter="05">三、烧伤病理生理、临床分期与现场急救转运</a>
+<a class="toc-link toc-major" href="#ch05-sec-3" data-target="ch05-sec-3" data-chapter="05">三、烧伤病理生理、临床分期与现场急救转运<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch05-sec-4" data-target="ch05-sec-4" data-chapter="05">四、烧伤休克的机制、诊断与补液公式精算</a>
 <a class="toc-link toc-major" href="#ch05-sec-5" data-target="ch05-sec-5" data-chapter="05">五、吸入性损伤与常见内脏并发症</a>
 <a class="toc-link toc-major" href="#ch05-sec-6" data-target="ch05-sec-6" data-chapter="05">六、烧伤全身性感染与创面感染防治</a>
@@ -1283,6 +1498,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
           <div class="acc-head">
             <span class="acc-dot"></span>
             <span class="acc-title">06 麻醉与重症监测</span>
+            <span class="acc-recite-badge">背诵6</span>
             <span class="acc-badge">17图</span>
             <button type="button" class="done-btn" data-chap="06" title="标记本章已复习">✓</button>
             <span class="acc-chev">▶</span>
@@ -1291,15 +1507,15 @@ body.view-all-mode .chap-footer-nav { display: none; }
             <a class="toc-link toc-major" href="#ch06-sec-ttsx-overview" data-target="ch06-sec-ttsx-overview" data-chapter="06">本章脉络梳理（天天师兄）</a>
 <a class="toc-link toc-major" href="#ch06-sec-1" data-target="ch06-sec-1" data-chapter="06">一、麻醉学概述、麻醉前评估（ASA 分级）与术前准备</a>
 <a class="toc-link toc-major" href="#ch06-sec-2" data-target="ch06-sec-2" data-chapter="06">二、气道评估、气道管理、气管内插管与喉罩</a>
-<a class="toc-link toc-major" href="#ch06-sec-3" data-target="ch06-sec-3" data-chapter="06">三、全身麻醉药：吸入、静脉、肌松与阿片类镇痛药</a>
-<a class="toc-link toc-major" href="#ch06-sec-4" data-target="ch06-sec-4" data-chapter="06">四、全身麻醉的实施、深度判断与并发症防治</a>
+<a class="toc-link toc-major" href="#ch06-sec-3" data-target="ch06-sec-3" data-chapter="06">三、全身麻醉药：吸入、静脉、肌松与阿片类镇痛药<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch06-sec-4" data-target="ch06-sec-4" data-chapter="06">四、全身麻醉的实施、深度判断与并发症防治<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch06-sec-5" data-target="ch06-sec-5" data-chapter="06">五、局部麻醉药理、不良反应与中毒抢救</a>
-<a class="toc-link toc-major" href="#ch06-sec-6" data-target="ch06-sec-6" data-chapter="06">六、常用局部麻醉技术与周围神经阻滞</a>
+<a class="toc-link toc-major" href="#ch06-sec-6" data-target="ch06-sec-6" data-chapter="06">六、常用局部麻醉技术与周围神经阻滞<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch06-sec-7" data-target="ch06-sec-7" data-chapter="06">七、椎管内麻醉平面定位与生理影响</a>
 <a class="toc-link toc-major" href="#ch06-sec-8" data-target="ch06-sec-8" data-chapter="06">八、蛛网膜下腔阻滞（腰麻）与鞍区麻醉</a>
-<a class="toc-link toc-major" href="#ch06-sec-9" data-target="ch06-sec-9" data-chapter="06">九、硬膜外阻滞、骶管麻醉与腰硬联合麻醉（CSEA）</a>
+<a class="toc-link toc-major" href="#ch06-sec-9" data-target="ch06-sec-9" data-chapter="06">九、硬膜外阻滞、骶管麻醉与腰硬联合麻醉（CSEA）<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch06-sec-10" data-target="ch06-sec-10" data-chapter="06">十、麻醉期间与麻醉恢复期（PACU）监测管理</a>
-<a class="toc-link toc-major" href="#ch06-sec-11" data-target="ch06-sec-11" data-chapter="06">十一、重症监测治疗（ICU）、氧动力学与机械通气</a>
+<a class="toc-link toc-major" href="#ch06-sec-11" data-target="ch06-sec-11" data-chapter="06">十一、重症监测治疗（ICU）、氧动力学与机械通气<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch06-sec-ttsx-summary" data-target="ch06-sec-ttsx-summary" data-chapter="06">本章串讲与速记总结（天天师兄）</a>
           </div>
         </div>
@@ -1308,6 +1524,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
           <div class="acc-head">
             <span class="acc-dot"></span>
             <span class="acc-title">07 颈部疾病</span>
+            <span class="acc-recite-badge">背诵2</span>
             <span class="acc-badge">14图</span>
             <button type="button" class="done-btn" data-chap="07" title="标记本章已复习">✓</button>
             <span class="acc-chev">▶</span>
@@ -1317,11 +1534,11 @@ body.view-all-mode .chap-footer-nav { display: none; }
 <a class="toc-link toc-major" href="#ch07-sec-1" data-target="ch07-sec-1" data-chapter="07">一、甲状腺外科解剖与生理概要</a>
 <a class="toc-link toc-major" href="#ch07-sec-2" data-target="ch07-sec-2" data-chapter="07">二、单纯性甲状腺肿</a>
 <a class="toc-link toc-major" href="#ch07-sec-3" data-target="ch07-sec-3" data-chapter="07">三、甲状腺功能亢进的外科治疗</a>
-<a class="toc-link toc-major" href="#ch07-sec-4" data-target="ch07-sec-4" data-chapter="07">四、甲状腺手术术后五大并发症鉴别与急救</a>
+<a class="toc-link toc-major" href="#ch07-sec-4" data-target="ch07-sec-4" data-chapter="07">四、甲状腺手术术后五大并发症鉴别与急救<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch07-sec-5" data-target="ch07-sec-5" data-chapter="07">五、甲状腺炎（亚急性甲状腺炎 vs 桥本甲状腺炎）</a>
 <a class="toc-link toc-major" href="#ch07-sec-6" data-target="ch07-sec-6" data-chapter="07">六、甲状腺腺瘤与甲状腺结节的诊断及处理原则</a>
 <a class="toc-link toc-major" href="#ch07-sec-7" data-target="ch07-sec-7" data-chapter="07">七、甲状腺癌的病理分型、分期与综合治疗</a>
-<a class="toc-link toc-major" href="#ch07-sec-8" data-target="ch07-sec-8" data-chapter="07">八、常见颈部肿块与颈淋巴结结核</a>
+<a class="toc-link toc-major" href="#ch07-sec-8" data-target="ch07-sec-8" data-chapter="07">八、常见颈部肿块与颈淋巴结结核<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch07-sec-ttsx-summary" data-target="ch07-sec-ttsx-summary" data-chapter="07">本章串讲与速记总结（天天师兄）</a>
           </div>
         </div>
@@ -1330,6 +1547,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
           <div class="acc-head">
             <span class="acc-dot"></span>
             <span class="acc-title">08 乳房疾病</span>
+            <span class="acc-recite-badge">背诵1</span>
             <span class="acc-badge">12图</span>
             <button type="button" class="done-btn" data-chap="08" title="标记本章已复习">✓</button>
             <span class="acc-chev">▶</span>
@@ -1342,7 +1560,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
 <a class="toc-link toc-major" href="#ch08-sec-4" data-target="ch08-sec-4" data-chapter="08">四、乳腺囊性增生病与常见良性肿瘤</a>
 <a class="toc-link toc-major" href="#ch08-sec-5" data-target="ch08-sec-5" data-chapter="08">五、乳腺癌的病因、筛查、临床表现与转移途径</a>
 <a class="toc-link toc-major" href="#ch08-sec-6" data-target="ch08-sec-6" data-chapter="08">六、乳腺癌的 TNM 分期、病理分型与分子分型</a>
-<a class="toc-link toc-major" href="#ch08-sec-7" data-target="ch08-sec-7" data-chapter="08">七、乳腺癌的手术治疗与腋窝管理</a>
+<a class="toc-link toc-major" href="#ch08-sec-7" data-target="ch08-sec-7" data-chapter="08">七、乳腺癌的手术治疗与腋窝管理<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch08-sec-8" data-target="ch08-sec-8" data-chapter="08">八、乳腺癌的全身系统治疗与放射治疗</a>
 <a class="toc-link toc-major" href="#ch08-sec-ttsx-summary" data-target="ch08-sec-ttsx-summary" data-chapter="08">本章串讲与速记总结（天天师兄）</a>
           </div>
@@ -1352,6 +1570,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
           <div class="acc-head">
             <span class="acc-dot"></span>
             <span class="acc-title">09 泌尿男生殖感染</span>
+            <span class="acc-recite-badge">背诵1</span>
             <span class="acc-badge">11图</span>
             <button type="button" class="done-btn" data-chap="09" title="标记本章已复习">✓</button>
             <span class="acc-chev">▶</span>
@@ -1362,7 +1581,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
 <a class="toc-link toc-major" href="#ch09-sec-2" data-target="ch09-sec-2" data-chapter="09">二、上尿路感染：急性肾盂肾炎</a>
 <a class="toc-link toc-major" href="#ch09-sec-3" data-target="ch09-sec-3" data-chapter="09">三、下尿路感染：急性膀胱炎、慢性膀胱炎与尿道炎</a>
 <a class="toc-link toc-major" href="#ch09-sec-4" data-target="ch09-sec-4" data-chapter="09">四、男生殖系统感染：急/慢性前列腺炎与附睾炎</a>
-<a class="toc-link toc-major" href="#ch09-sec-5" data-target="ch09-sec-5" data-chapter="09">五、泌尿系结核：发病机制、病理演变与临床表现</a>
+<a class="toc-link toc-major" href="#ch09-sec-5" data-target="ch09-sec-5" data-chapter="09">五、泌尿系结核：发病机制、病理演变与临床表现<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch09-sec-6" data-target="ch09-sec-6" data-chapter="09">六、泌尿系结核的诊断与鉴别诊断</a>
 <a class="toc-link toc-major" href="#ch09-sec-7" data-target="ch09-sec-7" data-chapter="09">七、泌尿系结核的规范治疗与手术决策</a>
 <a class="toc-link toc-major" href="#ch09-sec-ttsx-summary" data-target="ch09-sec-ttsx-summary" data-chapter="09">本章串讲与速记总结（天天师兄）</a>
@@ -1373,6 +1592,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
           <div class="acc-head">
             <span class="acc-dot"></span>
             <span class="acc-title">10 前列腺增生与结石</span>
+            <span class="acc-recite-badge">背诵1</span>
             <span class="acc-badge">16图</span>
             <button type="button" class="done-btn" data-chap="10" title="标记本章已复习">✓</button>
             <span class="acc-chev">▶</span>
@@ -1383,7 +1603,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
 <a class="toc-link toc-major" href="#ch10-sec-2" data-target="ch10-sec-2" data-chapter="10">二、BPH 临床表现、诊断评估与鉴别诊断</a>
 <a class="toc-link toc-major" href="#ch10-sec-3" data-target="ch10-sec-3" data-chapter="10">三、BPH 阶梯治疗、手术指征、术式选择与随访</a>
 <a class="toc-link toc-major" href="#ch10-sec-4" data-target="ch10-sec-4" data-chapter="10">四、泌尿系统结石：危险因素、四大成分与病理生理</a>
-<a class="toc-link toc-major" href="#ch10-sec-5" data-target="ch10-sec-5" data-chapter="10">五、上尿路结石：临床表现、并发症与影像学诊断</a>
+<a class="toc-link toc-major" href="#ch10-sec-5" data-target="ch10-sec-5" data-chapter="10">五、上尿路结石：临床表现、并发症与影像学诊断<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch10-sec-6" data-target="ch10-sec-6" data-chapter="10">六、上尿路结石阶梯治疗、双侧结石处理原则与预防</a>
 <a class="toc-link toc-major" href="#ch10-sec-7" data-target="ch10-sec-7" data-chapter="10">七、下尿路结石：膀胱结石与尿道结石</a>
 <a class="toc-link toc-major" href="#ch10-sec-ttsx-summary" data-target="ch10-sec-ttsx-summary" data-chapter="10">本章串讲与速记总结（天天师兄）</a>
@@ -1394,6 +1614,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
           <div class="acc-head">
             <span class="acc-dot"></span>
             <span class="acc-title">11 泌尿男生殖肿瘤</span>
+            
             <span class="acc-badge">12图</span>
             <button type="button" class="done-btn" data-chap="11" title="标记本章已复习">✓</button>
             <span class="acc-chev">▶</span>
@@ -1414,17 +1635,18 @@ body.view-all-mode .chap-footer-nav { display: none; }
           <div class="acc-head">
             <span class="acc-dot"></span>
             <span class="acc-title">12 泌尿总论、损伤与鉴别</span>
+            <span class="acc-recite-badge">背诵2</span>
             <span class="acc-badge">5图</span>
             <button type="button" class="done-btn" data-chap="12" title="标记本章已复习">✓</button>
             <span class="acc-chev">▶</span>
           </div>
           <div class="acc-body">
             <a class="toc-link toc-major" href="#ch12-sec-ttsx-overview" data-target="ch12-sec-ttsx-overview" data-chapter="12">本章脉络梳理（天天师兄）</a>
-<a class="toc-link toc-major" href="#ch12-sec-1" data-target="ch12-sec-1" data-chapter="12">一、泌尿、男生殖系统外科解剖与核心症状学</a>
+<a class="toc-link toc-major" href="#ch12-sec-1" data-target="ch12-sec-1" data-chapter="12">一、泌尿、男生殖系统外科解剖与核心症状学<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch12-sec-2" data-target="ch12-sec-2" data-chapter="12">二、泌尿专科实验室检查（尿三杯、前列腺液与 PSA）</a>
 <a class="toc-link toc-major" href="#ch12-sec-3" data-target="ch12-sec-3" data-chapter="12">三、肾损伤与输尿管损伤</a>
 <a class="toc-link toc-major" href="#ch12-sec-4" data-target="ch12-sec-4" data-chapter="12">四、膀胱损伤：腹膜外型 vs 腹膜内型破裂</a>
-<a class="toc-link toc-major" href="#ch12-sec-5" data-target="ch12-sec-5" data-chapter="12">五、男性尿道损伤：前尿道（球部）vs 后尿道（膜部）</a>
+<a class="toc-link toc-major" href="#ch12-sec-5" data-target="ch12-sec-5" data-chapter="12">五、男性尿道损伤：前尿道（球部）vs 后尿道（膜部）<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch12-sec-6" data-target="ch12-sec-6" data-chapter="12">六、阴茎损伤与睾丸损伤</a>
 <a class="toc-link toc-major" href="#ch12-sec-7" data-target="ch12-sec-7" data-chapter="12">七、泌尿外科跨章核心鉴别与考前红线总表</a>
 <a class="toc-link toc-major" href="#ch12-sec-ttsx-summary" data-target="ch12-sec-ttsx-summary" data-chapter="12">本章串讲与速记总结（天天师兄）</a>
@@ -1435,6 +1657,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
           <div class="acc-head">
             <span class="acc-dot"></span>
             <span class="acc-title">13 胸部损伤与胸膜疾病</span>
+            <span class="acc-recite-badge">背诵1</span>
             <span class="acc-badge">10图</span>
             <button type="button" class="done-btn" data-chap="13" title="标记本章已复习">✓</button>
             <span class="acc-chev">▶</span>
@@ -1444,11 +1667,30 @@ body.view-all-mode .chap-footer-nav { display: none; }
 <a class="toc-link toc-major" href="#ch13-sec-1" data-target="ch13-sec-1" data-chapter="13">一、胸部损伤分类、生理基础与急救及开胸指征</a>
 <a class="toc-link toc-major" href="#ch13-sec-2" data-target="ch13-sec-2" data-chapter="13">二、肋骨骨折与连枷胸</a>
 <a class="toc-link toc-major" href="#ch13-sec-3" data-target="ch13-sec-3" data-chapter="13">三、三类气胸的机制鉴别与急救处理</a>
-<a class="toc-link toc-major" href="#ch13-sec-4" data-target="ch13-sec-4" data-chapter="13">四、胸腔闭式引流术的原理、操作与拔管规范</a>
+<a class="toc-link toc-major" href="#ch13-sec-4" data-target="ch13-sec-4" data-chapter="13">四、胸腔闭式引流术的原理、操作与拔管规范<span class="toc-recite-pill">【背诵】</span></a>
 <a class="toc-link toc-major" href="#ch13-sec-5" data-target="ch13-sec-5" data-chapter="13">五、血胸的分类、进行性血胸判别与治疗</a>
 <a class="toc-link toc-major" href="#ch13-sec-6" data-target="ch13-sec-6" data-chapter="13">六、心脏损伤与 Beck 三联征</a>
 <a class="toc-link toc-major" href="#ch13-sec-7" data-target="ch13-sec-7" data-chapter="13">七、急性脓胸与慢性脓胸（第 28 章重点）</a>
 <a class="toc-link toc-major" href="#ch13-sec-ttsx-summary" data-target="ch13-sec-ttsx-summary" data-chapter="13">本章串讲与速记总结（天天师兄）</a>
+          </div>
+        </div>
+        <div class="acc-chap" data-chapter="14" data-title="14 历年必背大题与名解补全【背诵】"
+             style="--ch-accent:#FF6B6B; --ch-dark:#BE123C; --ch-soft:#FFE4E6; --ch-tint:#FFF5F5;">
+          <div class="acc-head">
+            <span class="acc-dot"></span>
+            <span class="acc-title">14 历年必背大题与名解【背诵】</span>
+            <span class="acc-recite-badge">背诵6</span>
+            
+            <button type="button" class="done-btn" data-chap="14" title="标记本章已复习">✓</button>
+            <span class="acc-chev">▶</span>
+          </div>
+          <div class="acc-body">
+            <a class="toc-link toc-major" href="#ch14-sec-1" data-target="ch14-sec-1" data-chapter="14">一、全站【背诵】大题与名解快速索引表（共 42 题）<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch14-sec-2" data-target="ch14-sec-2" data-chapter="14">二、外科无菌术与手术区域消毒原则（外总实验课必考）<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch14-sec-3" data-target="ch14-sec-3" data-chapter="14">三、肿瘤外科学核心考点（无瘤原则与综合治疗）<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch14-sec-4" data-target="ch14-sec-4" data-chapter="14">四、急性肾衰竭与重症监测补充（第十七章）<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch14-sec-5" data-target="ch14-sec-5" data-chapter="14">五、神经外科核心考点（颅内压增高与脑疝）<span class="toc-recite-pill">【背诵】</span></a>
+<a class="toc-link toc-major" href="#ch14-sec-6" data-target="ch14-sec-6" data-chapter="14">六、主动脉疾病核心考点（第三十三章）<span class="toc-recite-pill">【背诵】</span></a>
           </div>
         </div>
     </nav>
@@ -1465,7 +1707,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
         <span class="stat-chip">精华二创版 · 零废话知识主干</span>
         <span class="stat-chip">11 个主干模块</span>
         <span class="stat-chip">4 幅精选医学插图</span>
-        <span class="stat-chip">融合天天师兄脉络与串讲</span>
+        <span class="stat-chip">【背诵】历年大题/名解 11 题</span>
       </div>
     </section>
           <article class="reading-card">
@@ -1675,7 +1917,7 @@ body.view-all-mode .chap-footer-nav { display: none; }
   <li><strong>公式算例</strong>：60 kg 男性，血钠 125 mmol/L，拟先提升至 130 mmol/L（ΔNa<sup>+</sup> = 5 mmol/L），理论需补 Na<sup>+</sup> = 5 × 60 × 0.6 = <strong>180 mmol</strong> ≈ 180 ÷ 17 ≈ <strong>10.6 g NaCl</strong>（总缺钠量若按 142 计算，应<strong>分次补充</strong>，切忌一次性输入，须动态复查血钠、Cl<sup>−</sup> 及血气）。</li>
   <li><strong>高渗盐水使用与防脑桥中央髓鞘溶解（ODS）</strong>：出现严重神经症状（抽搐、昏迷）时可在严密监测下输注 <strong>3% 氯化钠</strong>（教材限速每小时不超过 <strong>100～150 ml</strong>；现代临床常小剂量间歇给药 100～150 ml，初始目标仅升钠 <strong>4～6 mmol/L</strong> 缓解急症）。慢性或病程不明低钠严禁纠钠过快（高危者 <strong>24 h 升幅 ≤ 8 mmol/L</strong>），以防脑细胞骤然脱水引发<strong>渗透性脱髓鞘综合征（ODS）</strong>；同时严防扩容后 ADH 骤降导致的意外“自发性过快升钠”。</li>
 </ul>
-<h2 id="ch01-sec-3">三、高渗性脱水与等渗性脱水（含三型脱水鉴别）</h2>
+<h2 id="ch01-sec-3" data-has-recite="true">三、高渗性脱水与等渗性脱水（含三型脱水鉴别）</h2>
 <h3>1. 高渗性脱水（低容量性高钠血症）</h3>
 <ul>
   <li><strong>定义</strong>：失水相对多于失钠，细胞内外液量均减少，血清 Na<sup>+</sup> <strong>&gt; 150 mmol/L</strong>（教材口径；一般临床 &gt; 145 mmol/L 即为高钠血症），血浆渗透压 <strong>&gt; 310 mOsm/(kg·H<sub>2</sub>O)</strong>。</li>
@@ -1720,7 +1962,18 @@ body.view-all-mode .chap-footer-nav { display: none; }
     </ol>
   </li>
 </ul>
-<h3>2. 等渗性脱水（外科最常见）</h3>
+<h3 data-has-recite="true">2. 等渗性脱水（外科最常见） <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R01" data-recite="true" data-chapter="01">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">等渗性脱水（名词解释）</span>
+    <span class="recite-src">★ 往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书499（WMU21级名解第2题★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span>水和钠成比例丧失，细胞外液容量减少，而血清钠浓度（<strong>135～145 mmol/L</strong>）与血浆渗透压仍在正常范围，是外科病人最常见的脱水类型。</li><li class="sub-item"><span class="recite-pt-lead">病理特点：</span><strong>短期内细胞内液量变化不大</strong>，但血容量锐减可迅速导致组织低灌注与休克。</li><li class="sub-item"><span class="recite-pt-lead">处理要点：</span>首选<strong>平衡盐溶液</strong>补充血容量，防止大量单用生理盐水引起高氯性酸中毒。</li></ul>
+</div>
+
 <ul>
   <li><strong>定义</strong>：水和钠按近似等渗比例急性丢失，<strong>细胞外液容量减少</strong>，但血清 Na<sup>+</sup>（<strong>135～150 mmol/L</strong>）与血浆渗透压（<strong>280～310 mOsm/L</strong>）仍在正常范围，初期细胞内外无明显渗透压差，细胞内液量相对稳定。<strong>血钠正常 ≠ 不缺水/不休克</strong>。</li>
   <li><div class="point-lead"><strong>四大病因</strong>：</div><ul class="sub-points"><li class="sub-item">① <strong>急性消化液丧失</strong>（肠外瘘、大量呕吐、腹泻）</li><li class="sub-item">② <strong>体液积聚于感染区/软组织/第三间隙</strong>（腹腔内或腹膜后感染、肠梗阻）</li><li class="sub-item">③ <strong>大量抽放胸腹水</strong></li><li class="sub-item">④ <strong>大面积烧伤</strong>创面渗出。</li></ul></li>
@@ -1728,7 +1981,18 @@ body.view-all-mode .chap-footer-nav { display: none; }
   <li><strong>诊断</strong>：急性失液史 + 低容量表现；血清 Na<sup>+</sup>、Cl<sup>−</sup> 基本正常；<strong>RBC、Hb、Hct 明显增高</strong>（合并出血时可不升高）；<strong>尿比重增高</strong>。</li>
   <li><div class="point-lead"><strong>治疗</strong>：</div><ul class="sub-points"><li class="sub-item">① 积极消除原发病</li><li class="sub-item">② 尽快静滴等渗晶体液扩容，<strong>首选平衡盐溶液</strong>（如乳酸钠与复方氯化钠混合液、碳酸氢钠与等渗盐水混合液），次选 0.9% NaCl（大量单用生理盐水其 Cl<sup>−</sup> 达 154 mmol/L，高于血浆约 103 mmol/L，易致<strong>高氯性代谢性酸中毒</strong>）</li><li class="sub-item">③ 快速输液须监测心功能（心率、CVP 或 PAWP）</li><li class="sub-item">④ <strong>预防低钾血症</strong>：纠水后 ECF 扩张稀释血钾且尿量恢复排钾增加，须监测血钾并在尿量充足后及时补钾。</li></ul></li>
 </ul>
-<h3>3. 三型脱水全景鉴别与相互转化</h3>
+<h3 data-has-recite="true">3. 三型脱水全景鉴别与相互转化 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R02" data-recite="true" data-chapter="01">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">病例分析</span>
+    <span class="recite-title">高渗性脱水误用纯糖液转为低渗性脱水伴休克病例分析</span>
+    <span class="recite-src">WMU21级 + 往届回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：WMU21级问答大题 第7题【病例题】 + 小红书494病例方向（高渗性脱水/休克/酸碱平衡紊乱）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">治疗前判断：</span>中度高渗性脱水（血钠<strong> 150 mmol/L</strong>、口渴剧烈、口唇干裂、烦躁不安、尿量减少至<strong> 700 ml/d</strong>），因发热、呕吐腹泻且饮水即吐致失水多于失钠。</li><li class="sub-item"><span class="recite-pt-lead">治疗前机制：</span><strong>细胞外液高渗刺激下丘脑口渴中枢与 ADH 释放</strong>，细胞内水分向细胞外转移致脑细胞脱水（烦躁），肾小管重吸收水增加致尿少。</li><li class="sub-item"><span class="recite-pt-lead">治疗后恶化原因：</span>仅静滴<strong> 5%</strong> 葡萄糖液<strong> 3000 ml/d</strong>（纯补水未补钠）致细胞外液被稀释，转化为重度低渗性脱水（血钠<strong> 122 mmol/L</strong>、尿钠<strong> 8 mmol/L</strong>）并继发低血容量性休克（BP 72/<strong>50 mmHg</strong>、浅表静脉萎陷、脉搏加快）。</li><li class="sub-item"><span class="recite-pt-lead">治疗后机制：</span>细胞外液低渗使水分反向移入细胞内，加重血容量不足与<strong>脑细胞水肿</strong>（嗜睡、疲软、面容憔悴），ADH 受抑制后低血容量又刺激醛固酮保钠排钾，故尿钠显著降低。</li><li class="sub-item"><span class="recite-pt-lead">补液与酸碱处理原则：</span>立即先用<strong>平衡盐溶液</strong>/<strong>等渗盐水</strong>扩容抗休克，再按公式补充<strong>高渗盐水</strong>（<strong>3%</strong>～<strong>5%</strong> NaCl）逐步纠钠（防<strong>渗透性脱髓鞘</strong>），同时监测血气与血钾纠正并发的酸碱失衡及低钾。</li></ul>
+</div>
+
 <div class="table-wrap"><table>
   <thead>
     <tr>
@@ -1790,8 +2054,19 @@ body.view-all-mode .chap-footer-nav { display: none; }
   </tbody>
 </table></div>
 <div class="callout-trap"><div class="point-lead"><strong>【高频考坑】三型脱水相互转化 &amp; 课件对比表三处纠偏</strong></div><ul class="sub-points"><li class="sub-item">① <strong>相互转化</strong>：等渗性脱水若未及时处理，经皮肤/呼吸持续不显性失水 → 转为<strong>高渗性脱水</strong>；若只大量补充不含钠的清水/葡萄糖液 → 转为<strong>低渗性脱水</strong>。</li><li class="sub-item">② <strong>课件第 28 页对比表勘误（以第 10 版教材正文为准）</strong>：等渗性脱水初期以<strong>细胞外液减少为主</strong>（非内外液同等丢失）、通常<strong>无明显口渴</strong>、补液应选<strong>平衡盐溶液或等渗盐水</strong>（而非表格误写的“低渗盐水”）。</li></ul></div>
-<h2 id="ch01-sec-4">四、水中毒与水肿</h2>
-<h3>1. 水中毒（稀释性低钠血症）</h3>
+<h2 id="ch01-sec-4" data-has-recite="true">四、水中毒与水肿</h2>
+<h3 data-has-recite="true">1. 水中毒（稀释性低钠血症） <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R03" data-recite="true" data-chapter="01">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">水中毒（名词解释）</span>
+    <span class="recite-src">★ 往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书499（WMU21级名解第3题★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span>机体摄入或输入水总量超过排出量，导致水分在体内潴留，引起血浆渗透压下降（&lt;<strong>280 mmol/L</strong>）和循环血量增多，又称<strong>稀释性低钠血症</strong>（血钠 &lt;<strong>135 mmol/L</strong>，重者 &lt;<strong>130 mmol/L</strong>）。</li><li class="sub-item"><span class="recite-pt-lead">本质特征：</span>细胞外液与细胞内液容量均增多，体钠总量正常或增多（<strong>高容量性低钠血症</strong>），突出危害为急性脑水肿与颅内压增高。</li><li class="sub-item"><span class="recite-pt-lead">紧急处理：</span>立即停止水分摄入，轻症限水即可，重症静脉滴注<strong> 3%</strong>～<strong>5%</strong> <strong>高渗盐水</strong>并联合利尿剂促进排水。</li></ul>
+</div>
+
 <ul>
   <li><strong>定义</strong>：水潴留使体液总量明显增多，血清 Na<sup>+</sup> <strong>&lt; 130 mmol/L</strong>，血浆渗透压 <strong>&lt; 280 mOsm/L</strong>，但<strong>体钠总量正常或增多</strong>。</li>
   <li><div class="point-lead"><strong>病因</strong>：</div><ul class="sub-points"><li class="sub-item">① <strong>肾排水能力严重障碍</strong>（最常见于<strong>急性肾衰竭</strong>少尿无尿期）</li><li class="sub-item">② <strong>ADH 分泌过多</strong>（外科大手术、创伤、疼痛、失血、休克等应激强烈刺激 ADH 释放）</li><li class="sub-item">③ 持续大量饮水或静脉输注过多过快不含盐/低渗液体，超过肾排水能力。</li></ul></li>
@@ -1854,7 +2129,18 @@ body.view-all-mode .chap-footer-nav { display: none; }
 <strong>【核心机制】为什么心衰患者全身水肿却仍持续激活 RAAS？</strong><br>
 心泵功能衰竭 → <strong>有效动脉循环灌注不足</strong> → 肾灌注下降 → 感受器误判为“缺水/低容量” → 持续激活 <strong>RAAS 与 ADH</strong> → 进一步水钠潴留、加重水肿。因此“全身水多/水肿”绝不等于“有效循环血量充足”。
 </div>
-<h2 id="ch01-sec-5">五、低钾血症与心肌电生理/心电图机制</h2>
+<h2 id="ch01-sec-5" data-has-recite="true">五、低钾血症与心肌电生理/心电图机制 <span class="recite-badge">【背诵】</span></h2>
+<div class="recite-box" id="recite-R04" data-recite="true" data-chapter="01">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">低钾血症的定义、病因及临床表现</span>
+    <span class="recite-src">★ WMU21级 + 往届回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：WMU21级问答大题 第2题（★） + 小红书499（WMU21级名解第1题★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">定义：</span>血清钾浓度低于<strong> 3.5 mmol/L</strong>，临床上以肌细胞功能障碍为主的病理状态。</li><li class="sub-item"><span class="recite-pt-lead">病因一（摄入不足）：</span><strong>长期禁食、进食不足</strong>，或全肠外营养（TPN）液中补钾不足。</li><li class="sub-item"><span class="recite-pt-lead">病因二（丢失过多）：</span><strong>经消化道丢失</strong>（严重呕吐、持续胃肠减压、肠瘘、腹泻）或经肾丢失（排钾利尿剂、醛固酮增多症、急性肾衰竭多尿期）。</li><li class="sub-item"><span class="recite-pt-lead">病因三（体内分布异常）：</span>大量输注葡萄糖联合<strong>胰岛素</strong>、碱中毒促使细胞外钾向细胞内转移。</li><li class="sub-item"><span class="recite-pt-lead">神经肌肉表现：</span><strong>最早出现肌无力</strong>，从四肢肌渐延及躯干与呼吸肌，伴腱反射减弱或消失、弛缓性瘫痪。</li><li class="sub-item"><span class="recite-pt-lead">消化与中枢表现：</span><strong>肠蠕动减弱致腹胀、恶心呕吐甚至麻痹性肠梗阻</strong>；精神萎靡、冷漠、嗜睡。</li><li class="sub-item"><span class="recite-pt-lead">心脏与心电图表现：</span>传导阻滞及节律异常；心电图早期 <strong>T 波降低、变平或倒置</strong>，随后 ST 段下移、QT 间期延长，典型特征为出现 <strong>U 波</strong>。</li><li class="sub-item"><span class="recite-pt-lead">酸碱失衡特征：</span>常合并代谢性碱中毒并出现<strong>反常性酸性尿</strong>。</li></ul>
+</div>
+
 <h3>1. 正常钾代谢</h3>
 <p>正常血清 K<sup>+</sup> 浓度为 <strong>3.5～5.5 mmol/L</strong>。体内钾分布极不均衡：<strong>约 90% 在细胞内</strong>、7.6% 在骨骼、1% 在跨细胞液、仅 <strong>1.4% 在细胞外液</strong>，因此<strong>血钾浓度 ≠ 全身总钾量</strong>。正常饮食日摄入钾 <strong>2～4 g</strong>，约 <strong>90% 经肾脏排出</strong>（肾排钾保钠能力极强），余经粪便与汗液。血钾平衡依赖 5 条途径：Na<sup>+</sup>-K<sup>+</sup> 泵分布、H<sup>+</sup>-K<sup>+</sup> 交换、肾小管跨膜电位、醛固酮与远端小管调节、出汗/结肠排钾。</p>
 <h3>2. 低钾血症定义与五大病因</h3>
@@ -1908,7 +2194,18 @@ body.view-all-mode .chap-footer-nav { display: none; }
 <ul>
   <li><div class="point-lead"><strong>低钾典型心电图演变</strong>：</div><ul class="sub-points sub-dotted"><li class="sub-item">早期 <strong>ST 段压低</strong>，<strong>T 波降低、变平、增宽或倒置</strong></li><li class="sub-item">随后出现<strong>明显 U 波</strong>及 <strong>QT 间期延长</strong>（实质常为 T 波与巨大 U 波融合所致的表观 <strong>QU 间期延长</strong>）</li><li class="sub-item">严重时 P 波增高、PR 延长、QRS 增宽及室上性/室性心动过速、房颤。心电图正常不能排除低钾，须以血清 K<sup>+</sup> &lt; 3.5 mmol/L 确诊。</li></ul></li>
 </ul>
-<h3>5. 治疗与静脉补钾五原则（高频必背）</h3>
+<h3 data-has-recite="true">5. 治疗与静脉补钾五原则（高频必背） <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R05" data-recite="true" data-chapter="01">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">简述低钾血症的治疗原则（静脉补钾原则）</span>
+    <span class="recite-src">★ WMU21级大题</span>
+  </div>
+  <div class="recite-subsrc">真题出处：WMU21级问答大题 第3题（★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">病因治疗与首选途径：</span><strong>积极治疗原发病</strong>；轻度低钾鼓励进食富钾食物，能口服者优先口服氯化钾（安全且不易高钾）。</li><li class="sub-item"><span class="recite-pt-lead">见尿补钾原则：</span>伴休克或少尿者应先积极扩容，待尿量超过<strong> 40 ml/h</strong>（或每日 &gt;<strong>500 ml</strong>）后再行静脉补钾。</li><li class="sub-item"><span class="recite-pt-lead">总量限制：</span>每日静脉补钾一般为 40～80 mmol（<strong>1 g</strong> KCl ≈ 13.4 mmol K⁺，约相当于氯化钾<strong> 3～6 g</strong>），严禁一日内企图完全补足细胞内缺钾。</li><li class="sub-item"><span class="recite-pt-lead">浓度限制：</span>每升输液中含钾量不宜超过 40 mmol（约相当于<strong> 0.3%</strong> 氯化钾，即<strong> 3 g/L</strong>），严禁直接静脉推注。</li><li class="sub-item"><span class="recite-pt-lead">速度限制：</span>缓慢静脉滴注，滴速控制在<strong> 20 mmol/h</strong> 以下（第 10 版教材校准：原回忆卷误印为 mmol/L）。</li><li class="sub-item"><span class="recite-pt-lead">危重例外与监测：</span><strong>仅在危及生命的心律失常或呼吸肌麻痹时</strong>，经中心静脉泵入较高浓度/速度钾液，并全程持续心电监护与复查血钾。</li></ul>
+</div>
+
 <p>积极治疗原发病；轻度者鼓励进食含钾食物（橘子、香蕉、咖啡）或<strong>首选口服氯化钾</strong>。不能口服者行静脉补钾，牢记换算：<strong>1 g KCl ≈ 13.4 mmol K<sup>+</sup></strong>，严格遵守以下安全原则：</p>
 <div class="table-wrap"><table>
   <thead>
@@ -1946,7 +2243,18 @@ body.view-all-mode .chap-footer-nav { display: none; }
     </tr>
   </tbody>
 </table></div>
-<h2 id="ch01-sec-6">六、高钾血症（急救四步法与钾-酸碱双向耦合）</h2>
+<h2 id="ch01-sec-6" data-has-recite="true">六、高钾血症（急救四步法与钾-酸碱双向耦合） <span class="recite-badge">【背诵】</span></h2>
+<div class="recite-box" id="recite-R06" data-recite="true" data-chapter="01">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">高钾血症的病因、临床表现、诊断要点及治疗原则</span>
+    <span class="recite-src">★ WMU21级大题</span>
+  </div>
+  <div class="recite-subsrc">真题出处：WMU21级问答大题 第2题附表（★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">诊断要点：</span>有致高钾病史且血清钾浓度 &gt;<strong>5.5 mmol/L</strong> 即可确诊，心电图变化具有重要辅助诊断价值。</li><li class="sub-item"><span class="recite-pt-lead">三大病因：</span><strong>摄入过多</strong>（过量补钾或大量输入久存库存血）、肾排钾障碍（急慢性肾衰竭、保钾利尿剂、盐皮质激素不足）、胞内钾移出（酸中毒、溶血、严重组织损伤/挤压综合征）。</li><li class="sub-item"><span class="recite-pt-lead">临床表现与心电图：</span>肢体软弱无力、手足感觉异常、腱反射减弱、神志模糊，严重者心动过缓、房室传导阻滞、室颤甚至心搏骤停；ECG 典型为 <strong>T 波高而尖</strong>、<strong>QT 间期缩短</strong>、<strong>QRS 波增宽</strong>、P 波低平消失。</li><li class="sub-item"><span class="recite-pt-lead">治疗第一步（停钾与抗毒）：</span>立即停用一切含钾药物与溶液；静脉缓慢注射<strong> 10%</strong> 葡萄糖酸钙<strong> 10～20 ml</strong> 直接对抗 K⁺ 对心肌的毒性（起效快、维持短）。</li><li class="sub-item"><span class="recite-pt-lead">治疗第二步（促钾内移与稀释）：</span>静滴<strong> 5%</strong> 碳酸氢钠<strong> 250 ml</strong>（第 10 版教材剂量）碱化稀释血液；<strong>10 U</strong> <strong>胰岛素</strong>加入<strong> 10%</strong> 葡萄糖<strong> 300～500 ml</strong> 静滴<strong> 1 小时</strong>（可降血钾<strong> 0.5～1.2 mmol/L</strong>）。</li><li class="sub-item"><span class="recite-pt-lead">治疗第三步（促钾排出）：</span>应用袢利尿剂（<strong>呋塞米</strong><strong> 40～100 mg</strong>）经肾排钾，口服或灌肠阳离子交换树脂（<strong>聚磺苯乙烯</strong><strong> 15 g</strong>，每日 2～3 次）经肠道排钾。</li><li class="sub-item"><span class="recite-pt-lead">治疗第四步（透析清除）：</span>上述措施无效或重度高钾血症时，<strong>血液透析</strong>是最快速、最有效的降钾手段。</li></ul>
+</div>
+
 <h3>1. 定义、病因与假性高钾辨析</h3>
 <ul>
   <li><strong>定义</strong>：血清 K<sup>+</sup> <strong>&gt; 5.5 mmol/L</strong>。若无高钾危险因素、病情稳定且心电图正常，抽血意外偏高须警惕采血溶血所致的<strong>假性高钾血症</strong>并复查（但若伴危险心电图改变，绝不可因等待复查延误急救）。</li>
@@ -2082,8 +2390,19 @@ body.view-all-mode .chap-footer-nav { display: none; }
     </tr>
   </tbody>
 </table></div>
-<h2 id="ch01-sec-8">八、酸碱平衡调节机制与血气分析判读基础</h2>
-<h3>1. 机体四层酸碱调节系统</h3>
+<h2 id="ch01-sec-8" data-has-recite="true">八、酸碱平衡调节机制与血气分析判读基础</h2>
+<h3 data-has-recite="true">1. 机体四层酸碱调节系统 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R07" data-recite="true" data-chapter="01">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">人体维持体液酸碱平衡的机制</span>
+    <span class="recite-src">★ WMU21级大题</span>
+  </div>
+  <div class="recite-subsrc">真题出处：WMU21级问答大题 第4题（★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">血液缓冲系统（瞬间反应）：</span><strong>包括碳酸氢盐</strong>（HCO₃⁻/H₂CO₃，最主要，缓冲所有固定酸）、磷酸盐、血浆蛋白及血红蛋白/氧合血红蛋白缓冲系统（主要缓冲挥发酸 CO₂）。</li><li class="sub-item"><span class="recite-pt-lead">肺的呼吸调节（数分钟起效）：</span><strong>通过改变通气量与 CO₂ 排出量调节血浆 H₂CO₃</strong>（PaCO₂）浓度，使 HCO₃⁻/H₂CO₃ 比值维持在 20:1 左右。</li><li class="sub-item"><span class="recite-pt-lead">组织细胞内液缓冲（2～4 小时起效）：</span><strong>通过跨膜离子交换</strong>（如 H⁺-Na⁺、H⁺-K⁺ 交换及 Cl⁻-HCO₃⁻ 转移）缓冲细胞外液酸碱变动并维持电中性。</li><li class="sub-item"><span class="recite-pt-lead">肾脏调节作用（最彻底、最持久，需数天）：</span><strong>通过泌 H⁺、重吸收 HCO₃⁻、磷酸盐酸化与产 NH₄⁺ 排出</strong>固定酸，保留碱性物质以维持血浆 HCO₃⁻ 稳态。</li></ul>
+</div>
+
 <p>正常动脉血 pH 为 <strong>7.35～7.45</strong>，酸碱平衡核心依托碳酸氢盐缓冲平衡式及 Henderson-Hasselbalch 方程：</p>
 <div class="tex-block">CO<sub>2</sub> + H<sub>2</sub>O ⇌ H<sub>2</sub>CO<sub>3</sub> ⇌ H<sup>+</sup> + HCO<sub>3</sub><sup>−</sup>   ｜  
 pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</sup>]</span><span class="den">0.03 × PaCO<sub>2</sub></span></span>  （正常 [HCO<sub>3</sub><sup>−</sup>] : [H<sub>2</sub>CO<sub>3</sub>] ≈ <strong>20 : 1</strong>）</div>
@@ -2224,8 +2543,19 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
     </tr>
   </tbody>
 </table></div>
-<h2 id="ch01-sec-9">九、代谢性酸中毒与代谢性碱中毒</h2>
-<h3>1. 代谢性酸中毒（临床最常见）</h3>
+<h2 id="ch01-sec-9" data-has-recite="true">九、代谢性酸中毒与代谢性碱中毒</h2>
+<h3 data-has-recite="true">1. 代谢性酸中毒（临床最常见） <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R08" data-recite="true" data-chapter="01">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">代谢性酸中毒（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书499（WMU21级名解第4题）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span><strong>细胞外液 H⁺ 增加和</strong>（或）HCO₃⁻ 丢失引起的血液 pH 下降，以血浆原发性 HCO₃⁻ 减少为特征，是临床上最常见的酸碱平衡失调类型。</li><li class="sub-item"><span class="recite-pt-lead">典型代偿与表现：</span>呼吸加深加快（<strong>Kussmaul 呼吸</strong>）以排出 CO₂，常伴疲乏、眩晕、嗜睡及心肌收缩力减弱。</li><li class="sub-item"><span class="recite-pt-lead">治疗核心：</span>优先消除病因与改善组织灌注，仅在较重酸中毒（如血浆 HCO₃⁻ &lt;<strong>10 mmol/L</strong> 或 pH &lt;7.15）时适量补碱，且须先保证通气通畅。</li></ul>
+</div>
+
 <ul>
   <li><strong>定义</strong>：细胞外液 H<sup>+</sup> 增加和（或）HCO<sub>3</sub><sup>−</sup> 丢失致 pH 下降，以血浆 <strong>HCO<sub>3</sub><sup>−</sup> 原发性减少</strong>为特征。</li>
   <li><strong>五大病因与 AG 分型</strong>：
@@ -2255,7 +2585,29 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 <div class="tex-block">补充 HCO<sub>3</sub><sup>−</sup> 量（mmol）= Δ[HCO<sub>3</sub><sup>−</sup>]（目标值 − 测得值）× 体重（kg）× 0.4<br>
 先输入计算量的 <strong>1/2</strong>，2～4 h 后复查血气调整（例：60 kg 患者 HCO<sub>3</sub><sup>−</sup> 从 8 升至 13 mmol/L → 5 × 60 × 0.4 = <strong>120 mmol</strong>）</div>
 <div class="callout-trap"><div class="point-lead"><strong>【高频考坑】纠酸三大并发症与临床指南差异</strong></div><ul class="sub-points"><li class="sub-item">① <strong>预防低钾血症</strong>：酸中毒纠正后 K<sup>+</sup> 大量转入细胞内，极易诱发或加重低钾，须动态查血钾。</li><li class="sub-item">② <strong>预防低钙抽搐</strong>：酸中毒时游离 Ca<sup>2+</sup> 相对偏高；纠酸后游离 Ca<sup>2+</sup> 骤降可诱发手足抽搐，必要时静注 10% 葡萄糖酸钙。</li><li class="sub-item">③ <strong>防高钠高渗与通气受限</strong>：5% NaHCO<sub>3</sub> 为高渗液，过快过多致高钠高渗；其缓冲反应生成的 CO<sub>2</sub> 须经肺排出，严重通气障碍者慎用。现代指南（SSC 2026/DKA 共识）对脓毒症乳酸性酸中毒或 DKA 均不常规按单阈值补碱，仅在严重酸血症（如脓毒症 pH ≤ 7.2 伴 AKI，或 DKA pH &lt; 7.0）等特定情境下评估应用。</li></ul></div>
-<h3>2. 代谢性碱中毒</h3>
+<h3 data-has-recite="true">2. 代谢性碱中毒 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R09" data-recite="true" data-chapter="01">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">代谢性碱中毒（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书499（WMU21级名解第5题）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span><strong>细胞外液碱增多和</strong>（或）H⁺ 丢失引起的血液 pH 升高，以血浆原发性 HCO₃⁻ 增多为特征。</li><li class="sub-item"><span class="recite-pt-lead">常见外科诱因：</span><strong>剧烈呕吐或长期胃肠减压致大量胃液</strong>（H⁺、Cl⁻、K⁺）丢失、低钾血症及过量输注碱性药物。</li><li class="sub-item"><span class="recite-pt-lead">临床特征：</span><strong>呼吸变浅变慢以潴留 CO₂</strong>，严重者因游离钙降低出现手足抽搐、烦躁谵妄及心律失常。</li></ul>
+</div>
+
+<div class="recite-box" id="recite-R10" data-recite="true" data-chapter="01">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">什么是反常性酸性尿？</span>
+    <span class="recite-src">★ WMU21级大题</span>
+  </div>
+  <div class="recite-subsrc">真题出处：WMU21级问答大题 第6题（★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span>低钾血症合并代谢性碱中毒时，病人体内处于碱中毒状态，但排出的尿液反而呈酸性，称为<strong>反常性酸性尿</strong>。</li><li class="sub-item"><span class="recite-pt-lead">跨膜交换机制：</span><strong>低钾血症时细胞内 K⁺ 向细胞外转移</strong>，同时细胞外 H⁺ 移入细胞内，导致细胞外液 H⁺ 下降而引发代谢性碱中毒。</li><li class="sub-item"><span class="recite-pt-lead">肾小管泌酸机制：</span><strong>肾小管上皮细胞内同样缺钾</strong>，远曲小管与集合管 K⁺-Na⁺ 交换减少，代之以 H⁺-Na⁺ 交换增强，尿中排 H⁺ 增多且 HCO₃⁻ 重吸收增加，故尿液呈酸性。</li></ul>
+</div>
+
 <ul>
   <li><strong>定义</strong>：细胞外液碱增多和（或）H<sup>+</sup> 丢失致 pH 升高，以血浆 <strong>HCO<sub>3</sub><sup>−</sup> 原发性增多</strong>为特征。</li>
   <li><strong>三大病因与维持机制</strong>：
@@ -2310,13 +2662,24 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   </tbody>
 </table></div>
       </div>
-      <section id="ch01-sec-ttsx-summary" class="ttsx-card ttsx-summary">
+      <section id="ch01-sec-ttsx-summary" class="ttsx-card ttsx-summary" data-has-recite="true">
   <div class="ttsx-card-head">
     <span class="ttsx-badge ttsx-badge-sum">考前串讲 · 天天师兄</span>
     <h2 class="ttsx-title">本章串讲与速记总结（融合天天师兄笔记）</h2>
     <div class="ttsx-source">参考来源：27外科笔记（天天师兄）· 体液失衡（按温医大第3章教学大纲精简整合）</div>
   </div>
-  <div class="ttsx-body"><h3>考前速记总表与核心数值锚点</h3>
+  <div class="ttsx-body"><h3 data-has-recite="true">考前速记总表与核心数值锚点 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R11" data-recite="true" data-chapter="01">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">临床上处理水、电解质及酸碱失调的基本原则</span>
+    <span class="recite-src">★ WMU21级大题</span>
+  </div>
+  <div class="recite-subsrc">真题出处：WMU21级问答大题 第5题（★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">详细采集病史与查体：</span><strong>充分掌握丢失途径、出入量及体征变化</strong>，形成初步临床判断。</li><li class="sub-item"><span class="recite-pt-lead">及时完善实验室检查：</span><strong>测定血钠、血钾、氯、渗透压、动脉血气分析及尿比重/尿钠</strong>，明确失调类型与严重程度。</li><li class="sub-item"><span class="recite-pt-lead">积极治疗原发病：</span><strong>在纠正水、电解质及酸碱失衡的同时消除病因</strong>（如止吐、控制感染、解除梗阻）。</li><li class="sub-item"><span class="recite-pt-lead">分清轻重缓急依次纠正：</span><strong>先积极补充血容量抗休克</strong>，再纠正缺氧状态，随后纠正严重酸中毒或碱中毒，并及时抢救危及生命的重度高钾血症。</li><li class="sub-item"><span class="recite-pt-lead">动态监测分次调整：</span><strong>边补液边观察生命体征、尿量及复查血气电解质</strong>，避免过度纠正或医源性转化。</li></ul>
+</div>
+
 <ul>
   <li><div class="point-lead"><strong>体液与正常值锚点</strong>：</div><ul class="sub-points sub-dotted"><li class="sub-item">体液 <strong>60%</strong> = ICF <strong>40%</strong> + ECF <strong>20%</strong>（血浆 <strong>5%</strong> + 组织间液 <strong>15%</strong>）</li><li class="sub-item">血钠 <strong>135～150 mmol/L</strong>（公式均值 <strong>142</strong>）</li><li class="sub-item">血浆渗透压 <strong>280～310 mOsm/L</strong></li><li class="sub-item">血钾 <strong>3.5～5.5 mmol/L</strong></li><li class="sub-item">血钙 <strong>2.25～2.75 mmol/L</strong></li><li class="sub-item">动脉血 pH <strong>7.35～7.45</strong>、PaCO<sub>2</sub> <strong>35～45 mmHg</strong>、HCO<sub>3</sub><sup>−</sup> <strong>22～27 mmol/L</strong>、BE <strong>±3 mmol/L</strong>。</li></ul></li>
   <li><strong>四大换算与必背公式</strong>：
@@ -2346,7 +2709,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
         <span class="stat-chip">精华二创版 · 零废话知识主干</span>
         <span class="stat-chip">9 个主干模块</span>
         <span class="stat-chip">8 幅精选医学插图</span>
-        <span class="stat-chip">融合天天师兄脉络与串讲</span>
+        <span class="stat-chip">【背诵】历年大题/名解 9 题</span>
       </div>
     </section>
           <article class="reading-card">
@@ -2372,8 +2735,19 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 </section>
 
       <div class="note-body">
-        <h2 id="ch02-sec-1">一、休克的概念、本质与分类</h2>
-<h3>1. 定义、本质与循环核心公式</h3>
+        <h2 id="ch02-sec-1" data-has-recite="true">一、休克的概念、本质与分类</h2>
+<h3 data-has-recite="true">1. 定义、本质与循环核心公式 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R12" data-recite="true" data-chapter="02">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">有效血容量 / 有效循环血量（名词解释）</span>
+    <span class="recite-src">★ 往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书499（WMU21级名解第9题★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span><strong>指单位时间内通过心血管系统进行循环的血量</strong>，不包括贮存于肝、脾和淋巴血窦中或停滞于毛细血管中的血量。</li><li class="sub-item"><span class="recite-pt-lead">三大维持要素：</span><strong>充足的血容量、有效的心搏出量、适宜的周围血管张力</strong>。</li><li class="sub-item"><span class="recite-pt-lead">临床意义：</span><strong>有效循环血量</strong>锐减是各类休克共同的始动病理生理环节。</li></ul>
+</div>
+
 <ul>
   <li><strong>定义</strong>：休克是机体<strong>有效循环血容量减少、组织灌注不足</strong>，导致<strong>细胞代谢紊乱和功能受损</strong>的病理生理过程（多病因综合征，向 <strong>MODS / MOF</strong> 进展）。</li>
   <li><strong>本质与特征</strong>：休克的<strong>本质</strong>是<strong>组织细胞氧供给不足和需求增加</strong>；休克的<strong>特征</strong>是<strong>产生炎症介质</strong>。治疗关键环节为恢复供氧、促进氧有效利用、重建氧供需平衡及防止多器官功能障碍。</li>
@@ -2501,7 +2875,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 
 <figure class="study-fig"><div class="fig-img-wrap"><img src="assets/figures/02/fig_06_sirs_mods_pathway.png" style="max-height:396px;" alt="创伤、感染与休克诱发全身炎症反应综合征（SIRS）及MODS机制流程图" loading="lazy"></div><figcaption><span class="fig-pill">图 2-7</span><span class="fig-cap-text">创伤、感染与休克诱发全身炎症反应综合征（SIRS）及MODS机制流程图</span><span class="fig-src">来源：教师课件《外科休克》</span></figcaption></figure>
 
-<h2 id="ch02-sec-3">三、内脏器官继发性损害与 MODS 判断标准</h2>
+<h2 id="ch02-sec-3" data-has-recite="true">三、内脏器官继发性损害与 MODS 判断标准</h2>
 <h3>1. 六大内脏器官继发性损害机制总表</h3>
 <div class="table-wrap"><table>
   <thead>
@@ -2544,7 +2918,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
     </tr>
   </tbody>
 </table></div>
-<h3>2. 多器官功能障碍综合征（MODS）八大系统判断标准（课件第 21 页）</h3>
+<h3 data-has-recite="true">2. 多器官功能障碍综合征（MODS）八大系统判断标准（课件第 21 页） <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R13" data-recite="true" data-chapter="02">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">多器官功能障碍综合征（MODS）（名词解释）</span>
+    <span class="recite-src">★ 往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书499（WMU21级名解第15题★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义（第 10 版规范术语）：</span><strong>指急性疾病</strong>（如严重创伤、休克、感染、大手术）过程中，同时或序贯继发两个或更多重要器官或系统的功能障碍甚至衰竭的临床综合征。</li><li class="sub-item"><span class="recite-pt-lead">病理本质：</span><strong>常由失控的全身炎症反应与组织持续低灌注/缺血-再灌注损伤诱发</strong>，是重症休克最主要的致死原因。</li><li class="sub-item"><span class="recite-pt-lead">防治关键：</span><strong>早期快速恢复组织灌注与氧供、控制原发感染与损伤源</strong>，避免进入不可逆多器官衰竭。</li></ul>
+</div>
+
 <p>MODS 指急性疾病过程中<strong>两个或两个以上</strong>器官系统发生功能障碍，须医疗干预才能维持内环境稳定（注：下表为课件采用的传统诊断框架；现代脓毒症临床操作性判断通常采用 <strong>SOFA 评分急性增加 ≥ 2 分</strong>，ARDS 采用 Berlin 定义不再要求 PCWP）。</p>
 <div class="table-wrap"><table>
   <thead>
@@ -2588,8 +2973,19 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
     </tr>
   </tbody>
 </table></div>
-<h2 id="ch02-sec-4">四、休克的临床表现、分度、诊断与系统监测</h2>
-<h3>1. 休克临床分期与分度（第 10 版教材表 5-1）</h3>
+<h2 id="ch02-sec-4" data-has-recite="true">四、休克的临床表现、分度、诊断与系统监测</h2>
+<h3 data-has-recite="true">1. 休克临床分期与分度（第 10 版教材表 5-1） <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R14" data-recite="true" data-chapter="02">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">简述休克的定义及临床表现</span>
+    <span class="recite-src">★ WMU21级 + 往届回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：WMU21级问答大题 第8题 + 小红书499（WMU21级名解第8题★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">定义：</span>由多种病因引起，最终共同以机体<strong>有效循环血量</strong>减少、组织灌注不足、细胞代谢紊乱和功能受损为主要病理生理改变的综合征。</li><li class="sub-item"><span class="recite-pt-lead">休克代偿期（轻度/早期）表现：</span>精神紧张、兴奋或烦躁不安；面色苍白、四肢湿冷；心率加快、脉压减小（&lt;<strong>30 mmHg</strong>，收缩压尚正常或略升）；呼吸加快、尿量正常或减少。</li><li class="sub-item"><span class="recite-pt-lead">休克抑制期/失代偿期（中重度）表现：</span><strong>神情淡漠、反应迟钝甚至意识模糊或昏迷</strong>；出冷汗、口唇肢端发绀、皮肤出现花斑；脉搏细速甚至摸不清、血压进行性下降甚至测不出；少尿甚至无尿。</li><li class="sub-item"><span class="recite-pt-lead">并发症警报信号：</span><strong>皮肤黏膜瘀点瘀斑或消化道出血提示并发 DIC</strong>；进行性呼吸困难、烦躁、发绀且常规吸氧不能改善提示并发 ARDS。</li></ul>
+</div>
+
 <div class="table-wrap"><table>
   <thead>
     <tr>
@@ -2675,7 +3071,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
     </tr>
   </tbody>
 </table></div>
-<h3>3. 特殊血流动力学与代谢监测（七项）</h3>
+<h3 data-has-recite="true">3. 特殊血流动力学与代谢监测（七项） <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R15" data-recite="true" data-chapter="02">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">中心静脉压（CVP）（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书499（WMU21级名解第10题）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span><strong>代表右心房或胸腔段腔静脉内的压力变化</strong>，反映全身血容量与右心功能之间的关系。</li><li class="sub-item"><span class="recite-pt-lead">正常参考值：</span><strong>5～10 cmH₂O</strong>（<strong>0.49～0.98 kPa</strong>）。</li><li class="sub-item"><span class="recite-pt-lead">临床判读：</span>&lt;<strong>5 cmH₂O</strong> 提示血容量不足；&gt;<strong>15 cmH₂O</strong> 提示心功能不全、静脉血管床过度收缩或肺循环阻力增高；&gt;<strong>20 cmH₂O</strong> 提示存在充血性心力衰竭。</li></ul>
+</div>
+
 <div class="table-wrap"><table>
   <thead>
     <tr>
@@ -2725,7 +3132,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 
 <figure class="study-fig"><div class="fig-img-wrap"><img src="assets/figures/02/fig_08_cvp_measurement.png" style="max-height:306px;" alt="中心静脉压（CVP）监测零点与右心房解剖关系示意图" loading="lazy"></div><figcaption><span class="fig-pill">图 2-8</span><span class="fig-cap-text">中心静脉压（CVP）监测零点与右心房解剖关系示意图</span><span class="fig-src">来源：教师课件《外科休克》</span></figcaption></figure>
 
-<h2 id="ch02-sec-5">五、外科休克的一般治疗原则</h2>
+<h2 id="ch02-sec-5" data-has-recite="true">五、外科休克的一般治疗原则 <span class="recite-badge">【背诵】</span></h2>
+<div class="recite-box" id="recite-R16" data-recite="true" data-chapter="02">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">简述外科休克的一般治疗原则</span>
+    <span class="recite-src">★ WMU21级大题</span>
+  </div>
+  <div class="recite-subsrc">真题出处：WMU21级问答大题 第9题前半（★，已按第10版教材补全校准）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心目标：</span>恢复有效组织灌注并提供足够氧供，防止多器官功能障碍综合征（<strong>MODS</strong>）发生。</li><li class="sub-item"><span class="recite-pt-lead">紧急治疗：</span>积极控制大出血、保证气道通畅与创伤制动；取<strong>休克体位</strong>（头和躯干抬高<strong> 20°</strong>～<strong>30°</strong>、下肢抬高<strong> 15°</strong>～<strong>20°</strong>）以增加回心血量；尽早建立静脉通路、早期吸氧、注意保温。</li><li class="sub-item"><span class="recite-pt-lead">补充血容量（关键措施）：</span>晶体液（<strong>平衡盐溶液</strong>）为容量复苏一线首选，大量复苏时联用胶体液或成分输血；按第 10 版教材<strong>早期达标治疗（EGDT）</strong>原则，争取在诊断最初<strong> 1 小时</strong>黄金时段内积极复苏。</li><li class="sub-item"><span class="recite-pt-lead">积极处理原发病：</span>在尽快恢复<strong>有效循环血量</strong>后及时手术去除病因（如止血、穿孔修补、坏死肠段切除或脓肿引流），必要时边抗休克边急诊手术。</li><li class="sub-item"><span class="recite-pt-lead">纠正酸碱失衡：</span>原则上<strong>“宁酸毋碱”</strong>，根本在于改善组织灌注，严重酸中毒时先保通气再适量补碱。</li><li class="sub-item"><span class="recite-pt-lead">合理应用血管活性药：</span>在充分补液基础上按需选用缩血管药（<strong>去甲肾上腺素</strong>、<strong>多巴胺</strong>）、扩血管药或强心药，同时防治 DIC 与保护重要脏器功能。</li></ul>
+</div>
+
 <ol>
   <li><div class="point-lead"><strong>紧急处理（先救命）</strong>：</div><ul class="sub-points sub-dotted"><li class="sub-item">保持呼吸道通畅、鼻导管或面罩吸氧</li><li class="sub-item">迅速控制活动性大出血</li><li class="sub-item">尽快建立两条以上大口径静脉通路（必要时骨内通路）</li><li class="sub-item">创伤临时制动</li><li class="sub-item"><strong>注意保温</strong>（预防创伤<strong>致死性三联征：低体温 + 酸中毒 + 凝血障碍</strong>）</li><li class="sub-item">教材休克体位为<strong>头和躯干抬高 20°～30°、下肢抬高 15°～20°</strong>以增回心血量。</li></ul></li>
   <li><strong>补充血容量（纠正低灌注的首要关键）</strong>：无论何型外科休克（心源性须控量防肺水肿），首要均为扩容——<strong>先晶后胶再输血</strong>。<strong>晶体液（首选平衡盐溶液）</strong>为一线选择，大量复苏可联合胶体液（注意：现代脓毒症指南不推荐羟乙基淀粉），必要时成分输血；争取在诊断后<strong>黄金 1 小时</strong>积极复苏（<strong>早期达标治疗 EGDT</strong>），现代临床强调以被动抬腿试验、SVV/PPV 等<strong>液体反应性</strong>动态指标而非单次静态 CVP 指导补液。</li>
@@ -2778,7 +3196,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   <li><div class="point-lead"><strong>糖皮质激素的五大药理作用</strong>：</div><ul class="sub-points"><li class="sub-item">① 阻断 α 受体扩血管、降外周阻力、改善微循环</li><li class="sub-item">② <strong>保护并稳定溶酶体膜，防止溶酶体破裂</strong></li><li class="sub-item">③ 增强心肌收缩力、增 CO</li><li class="sub-item">④ 保护线粒体功能、防白细胞凝集</li><li class="sub-item">⑤ 促糖异生使乳酸转为葡萄糖，减轻酸中毒。<strong>教材规范</strong>：适用于感染性休克及严重休克，<strong>限于早期、用量宜大、维持不超过 48 小时</strong>（防急性胃黏膜损害与免疫抑制）。</li></ul></li>
 </ol>
 <div class="callout-trap"><div class="point-lead"><strong>【高频考坑】第 10 版教材口径 vs 现代临床指南（SSC 2026 / 欧洲创伤指南）五大对照</strong></div><ul class="sub-points"><li class="sub-item">① <strong>感染性休克一线升压药</strong>：教材并列多巴胺与去甲肾上腺素；现代一线明确首选<strong>去甲肾上腺素</strong>。</li><li class="sub-item">② <strong>乳酸性酸中毒补碱</strong>：教材强调改善灌注并适时 5% NaHCO<sub>3</sub>；现代不推荐仅为改善血流动力学常规补碱，仅在严重酸血症（pH ≤ 7.2）合并中重度 AKI（AKIN 2～3 期）时考虑。</li><li class="sub-item">③ <strong>糖皮质激素</strong>：教材为早期大剂量短程（≤ 48 h）；现代仅对持续需升压药的感染性休克有条件推荐静脉氢化可的松 <strong>200 mg/d</strong>，明确反对 &gt; 400 mg/d 且 &lt; 3 天的高剂量短程方案。</li><li class="sub-item">④ <strong>创伤大出血复苏</strong>：现代推行<strong>损伤控制性复苏（限制性液体复苏 + 早期血制品 + 伤后 3 h 内氨甲环酸）</strong>，无颅脑伤控制出血前允许性低血压（SBP 80～90 / MAP 50～60 mmHg）；重型颅脑伤（GCS ≤ 8）须维持 <strong>MAP ≥ 80 mmHg</strong>。</li><li class="sub-item">⑤ 考试严格遵循第 10 版教材与课件，临床实践遵循最新指南。</li></ul></div>
-<h2 id="ch02-sec-6">六、低血容量性休克（失血性休克与创伤性休克）</h2>
+<h2 id="ch02-sec-6" data-has-recite="true">六、低血容量性休克（失血性休克与创伤性休克） <span class="recite-badge">【背诵】</span></h2>
+<div class="recite-box" id="recite-R17" data-recite="true" data-chapter="02">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">低血容量性休克（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书499（WMU21级名解第11题）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span>因大量出血（失血性休克）或大量体液丢失、液体积存于第三间隙导致<strong>有效循环血量</strong>急剧降低而引起的休克。</li><li class="sub-item"><span class="recite-pt-lead">外科常见类型：</span>失血性休克与创伤性休克（后者合并广泛组织损伤、炎症介质释放，更易进展为 <strong>MODS</strong>）。</li><li class="sub-item"><span class="recite-pt-lead">救治双核心：</span><strong>迅速补充血容量与尽快有效止血/处理原发伤</strong>。</li></ul>
+</div>
+
 <h3>1. 失血性休克</h3>
 <ul>
   <li><strong>病因与阈值</strong>：大血管破裂、肝脾破裂、食管胃底曲张静脉破裂或上消化道大出血等。<strong>迅速失血超过全身总血量 20%</strong> 时即发生休克（兼顾失血量与失血速度）。年轻人心血管代偿强，大量出血早期血压仍可近正常；老年人常合并心脏病，大出血易并发心衰而呈<strong>失血性 + 心源性混合休克</strong>。</li>
@@ -2790,7 +3219,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
     </ol>
   </li>
 </ul>
-<h3>2. CVP 与 BP 联合指导液体复苏（教材表 5-2，高频必考）</h3>
+<h3 data-has-recite="true">2. CVP 与 BP 联合指导液体复苏（教材表 5-2，高频必考） <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R18" data-recite="true" data-chapter="02">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">补液试验的定义、操作与临床意义</span>
+    <span class="recite-src">★ 往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书499（WMU21级名解第14题★）+ 小红书476大题</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">适用场景：</span>休克病人中心静脉压（<strong>CVP</strong>）正常而动脉血压（BP）偏低，临床难以区分<strong>“血容量不足”</strong>还是<strong>“心功能不全”</strong>时进行鉴别。</li><li class="sub-item"><span class="recite-pt-lead">标准操作：</span>取<strong>等渗盐水</strong><strong> 250 ml</strong>，于<strong> 5～10 分钟</strong>内经静脉快速注入，同时动态监测血压与 <strong>CVP</strong> 变化。</li><li class="sub-item"><span class="recite-pt-lead">结果判读一（提示血容量不足）：</span>若血压明显升高而 <strong>CVP</strong> 保持不变，说明心脏储备良好，应继续积极补充血容量。</li><li class="sub-item"><span class="recite-pt-lead">结果判读二（提示心功能不全）：</span>若血压无明显升高而 <strong>CVP</strong> 迅速升高<strong> 3～5 cmH₂O</strong>（<strong>0.29～0.49 kPa</strong>），提示心功能不全，应控制补液速度并给予强心、血管活性药物支持。</li></ul>
+</div>
+
 <div class="table-wrap"><table>
   <thead>
     <tr>
@@ -2866,7 +3306,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
     </tr>
   </tbody>
 </table></div>
-<h2 id="ch02-sec-7">七、感染性休克（SIRS、冷/暖休克与集束化治疗）</h2>
+<h2 id="ch02-sec-7" data-has-recite="true">七、感染性休克（SIRS、冷/暖休克与集束化治疗）</h2>
 <h3>1. 病因、机制与诊断体系（SIRS vs Sepsis-3）</h3>
 <ul>
   <li><strong>常见外科病因</strong>：常继发于以<strong>革兰阴性杆菌（内毒素/LPS）</strong>为主的感染（如急性弥漫性腹膜炎、胆道感染、绞窄性肠梗阻、泌尿系感染，又称<strong>内毒素性休克</strong>；G<sup>+</sup> 菌及真菌亦可引起），病死率高达 <strong>30%～50%</strong>。内毒素结合补体/抗体刺激交感血管痉挛并损内皮，释 TNF-α、IL-1、IL-6、NO、组胺、激肽与溶酶体酶 → 血管扩张（相对低容量）+ 毛细血管渗漏（绝对低容量与组织水肿）+ 微循环分布不均 + 线粒体用氧障碍。</li>
@@ -2880,7 +3320,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   </li>
   <li><strong>教材传统诊断 vs 现代 Sepsis-3</strong>：教材定义感染性休克 = <strong>SIRS + 细菌学/临床感染证据 + 休克表现</strong>；现代 <strong>Sepsis-3</strong> 定义脓毒症 = 感染致宿主反应失调引起危及生命的器官功能障碍（<strong>SOFA 评分急性增加 ≥ 2 分</strong>），感染性休克 = 充分容量复苏后仍需血管加压药维持 <strong>MAP ≥ 65 mmHg</strong> 且血乳酸 <strong>&gt; 2 mmol/L</strong>。</li>
 </ul>
-<h3>2. 冷休克与暖休克鉴别（第 10 版教材表 5-3，高频必考）</h3>
+<h3 data-has-recite="true">2. 冷休克与暖休克鉴别（第 10 版教材表 5-3，高频必考） <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R19" data-recite="true" data-chapter="02">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">冷休克与暖休克（低动力型 vs 高动力型）（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书499（WMU21级名解第12–13题）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">冷休克（低动力型 / 低排高阻型）：</span>外周血管收缩、微循环淤滞、大量毛细血管渗出致血容量和心排血量减少；临床见皮肤苍白湿冷/花斑、脉搏细速、脉压 &lt;<strong>30 mmHg</strong>、尿量 &lt;<strong>25 ml/h</strong>、神志躁动或淡漠，多见于革兰阴性菌感染及革兰阳性菌休克加重期。</li><li class="sub-item"><span class="recite-pt-lead">暖休克（高动力型 / 高排低阻型）：</span>外周血管扩张、阻力降低，心排血量正常或增高，但伴血流分布异常、动静脉短路开放与细胞氧利用障碍；临床见皮肤温暖干燥潮红、神志清醒、脉压 &gt;<strong>30 mmHg</strong>、尿量 &gt;<strong>30 ml/h</strong>，仅见于部分革兰阳性菌感染早期。</li></ul>
+</div>
+
 <div class="table-wrap"><table>
   <thead>
     <tr>
@@ -2928,7 +3379,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   </tbody>
 </table></div>
 <p><strong>临床警示</strong>：暖休克同样存在严重微循环分流与细胞缺氧，绝不可因四肢温暖误判为无休克，也不能单凭冷暖直接判定病原菌。</p>
-<h3>3. 感染性休克综合治疗与集束化方案（SSC Bundle）</h3>
+<h3 data-has-recite="true">3. 感染性休克综合治疗与集束化方案（SSC Bundle） <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R20" data-recite="true" data-chapter="02">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">简述感染性休克的治疗原则（含 1 小时集束化治疗）</span>
+    <span class="recite-src">★ WMU21级大题</span>
+  </div>
+  <div class="recite-subsrc">真题出处：WMU21级问答大题 第9题后半（★，已按第10版教材 SSC Hour-1 Bundle 校准）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">总体策略：</span><strong>休克未纠正时着重抗休克同时兼顾抗感染</strong>；休克纠正后着重控制感染，核心是尽早外科引流或清除原发感染灶。</li><li class="sub-item">SSC<strong> 1 小时</strong>集束化治疗（<strong>Hour-1 Bundle</strong>）要点：立即测血清乳酸（&gt;<strong>2 mmol/L</strong> 需复测）、用抗生素前留取血培养、尽早静滴广谱抗菌药物、低血压或乳酸 <strong>≥4 mmol/L</strong> 时快速输注晶体液<strong> 30 ml/kg</strong>、补液后仍低血压则用血管加压药维持 <strong>MAP ≥65 mmHg</strong>。</li><li class="sub-item"><span class="recite-pt-lead">补充血容量：</span>首选<strong>平衡盐溶液</strong>，辅以胶体液或红细胞，并在 <strong>CVP</strong> 监测下调节速度以防心肺肾负荷过重。</li><li class="sub-item"><span class="recite-pt-lead">控制感染：</span><strong>早期经验性广谱抗菌药物</strong>，获药敏结果后精准降阶梯，同时必须尽早手术或穿刺引流处理原发感染病灶。</li><li class="sub-item"><span class="recite-pt-lead">纠正酸中毒与血管活性药：</span>感染性休克酸中毒出现早且重，补容同时可另一通道滴注<strong> 5%</strong> NaHCO₃<strong> 200 ml</strong> 并按血气调整；补容纠酸后未好转时联合应用<strong>去甲肾上腺素</strong>/<strong>多巴胺</strong>等心血管活性药与强心支持。</li></ul>
+</div>
+
 <ul>
   <li><strong>总体外科策略</strong>：教材原则为“<strong>休克未纠正前着重抗休克、同时抗感染；休克纠正后着重抗感染</strong>”，核心在于<strong>扩容复苏 + 早期广谱抗菌 + 尽早外科控制感染源</strong>三线并进（穿孔修补、脓肿穿刺/切开引流、化脓性胆管炎解除梗阻、坏死组织清创——单用抗生素绝不能替代病灶清除，SSC 2026 建议感染源控制理想在 <strong>6 小时内</strong>完成）。</li>
   <li><strong>分项规范措施</strong>：
@@ -3003,7 +3465,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
         <span class="stat-chip">精华二创版 · 零废话知识主干</span>
         <span class="stat-chip">9 个主干模块</span>
         <span class="stat-chip">9 幅精选医学插图</span>
-        <span class="stat-chip">融合天天师兄脉络与串讲</span>
+        
       </div>
     </section>
           <article class="reading-card">
@@ -3022,7 +3484,9 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 </section>
 
       <div class="note-body">
-        <h2 id="ch03-sec-1">一、外科感染总论：概念、分类、发病机制与治疗原则</h2>
+        
+<div class="recite-empty-banner">本章暂无 WMU21 级大题或往届真题回忆收录的【背诵】大题（均为选择/理解核心考点）；关闭顶部「只看【背诵】」即可浏览全章精讲。</div>
+<h2 id="ch03-sec-1">一、外科感染总论：概念、分类、发病机制与治疗原则</h2>
 <h3>1. 概念、特点与分类</h3>
 <div class="point-group"><ul class="sub-points sub-dotted"><li class="sub-item"><strong>外科感染</strong>是指需要外科处理的感染，包括与创伤、烧伤、手术相关的感染。临床特点：多由细菌引起且常为<strong>混合感染</strong></li><li class="sub-item">浅部局部症状突出（红、肿、热、痛、功能障碍），深部体表红肿可不明显</li><li class="sub-item">常伴组织坏死与脓肿</li><li class="sub-item">重者可进展为脓毒症。</li></ul></div>
 <div class="table-wrap"><table>
@@ -3517,7 +3981,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
         <span class="stat-chip">精华二创版 · 零废话知识主干</span>
         <span class="stat-chip">10 个主干模块</span>
         <span class="stat-chip">8 幅精选医学插图</span>
-        <span class="stat-chip">融合天天师兄脉络与串讲</span>
+        <span class="stat-chip">【背诵】历年大题/名解 1 题</span>
       </div>
     </section>
           <article class="reading-card">
@@ -3536,7 +4000,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 </section>
 
       <div class="note-body">
-        <h2 id="ch04-sec-1">一、创伤的概念、分类与常见损伤形态</h2>
+        <h2 id="ch04-sec-1" data-has-recite="true">一、创伤的概念、分类与常见损伤形态</h2>
 <h3>1. 创伤的定义与流行病学</h3>
 <ul>
   <li><strong>流行病学</strong>：创伤是人类的<strong>第四大死因</strong>，同时也是 <strong>45 岁以下人群的第一大死因</strong>。</li>
@@ -3544,7 +4008,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   <li><strong>广义定义</strong>：涵盖物理（热力、低温、电击、电离辐射）、化学及心理等因素所致的机体伤害。</li>
 </ul>
 <div class="callout-trap"><span class="callout-label">【高频考坑】</span>创伤不等于开放性伤口。皮肤完整并不排除深部严重损伤（如车祸闭合性肝脾破裂、骨盆骨折大出血），切忌仅凭皮肤有无破损或表面伤口大小判断伤情轻重。</div>
-<h3>2. 创伤的四维分类体系与创伤评分</h3>
+<h3 data-has-recite="true">2. 创伤的四维分类体系与创伤评分 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R21" data-recite="true" data-chapter="04">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">开放性损伤（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书476（名解回忆）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span><strong>按伤后皮肤或黏膜完整性分类</strong>，凡致伤因素造成体表皮肤或黏膜破损、深部组织与外界相通的创伤称为开放性损伤（开放伤）。</li><li class="sub-item"><span class="recite-pt-lead">常见类型：</span><strong>包括擦伤、撕裂伤、切割伤、砍伤、刺伤等</strong>；按伤道有无出口又分为贯通伤（有入口有出口）与盲管伤（仅有入口）。</li><li class="sub-item"><span class="recite-pt-lead">临床特点：</span><strong>创口常有不同程度污染</strong>，易发生细菌及厌氧菌（如破伤风）感染，需及时规范清创。</li></ul>
+</div>
+
 <div class="table-wrap"><table>
   <thead>
     <tr>
@@ -4273,7 +4748,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
         <span class="stat-chip">精华二创版 · 零废话知识主干</span>
         <span class="stat-chip">9 个主干模块</span>
         <span class="stat-chip">9 幅精选医学插图</span>
-        <span class="stat-chip">融合天天师兄脉络与串讲</span>
+        <span class="stat-chip">【背诵】历年大题/名解 1 题</span>
       </div>
     </section>
           <article class="reading-card">
@@ -4486,7 +4961,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
     </tr>
   </tbody>
 </table></div>
-<h2 id="ch05-sec-3">三、烧伤病理生理、临床分期与现场急救转运</h2>
+<h2 id="ch05-sec-3" data-has-recite="true">三、烧伤病理生理、临床分期与现场急救转运</h2>
 <h3>1. 烧伤临床四期演变</h3>
 <p>轻度烧伤分期不明显；严重烧伤四期无绝对时间界线且相互交错重叠：</p>
 <ol>
@@ -4495,7 +4970,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   <li><strong>创面修复期</strong>：伤后即刻启动直至完全封闭；浅Ⅱ°/无感染深Ⅱ°可自愈，Ⅲ°及重感染深Ⅱ°须自体植皮。</li>
   <li><strong>康复期</strong>：严重烧伤应<strong>早期介入康复治疗并持续终生</strong>（手术重建、物理/作业治疗、光电治疗及心理干预），防治瘢痕挛缩与功能障碍。</li>
 </ol>
-<h3>2. 治疗六原则与现场急救、转运及入院初期处理</h3>
+<h3 data-has-recite="true">2. 治疗六原则与现场急救、转运及入院初期处理 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R22" data-recite="true" data-chapter="05">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">烧伤的治疗原则</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书494（2024真题简答回忆，已按第10版教材校准）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><strong>迅速终止热力等致伤因素</strong>，确保呼吸道通畅（警惕吸入性损伤），并尽早实施冷疗。</li><li class="sub-item">及时进行抗应激、抗炎及规范液体复苏（休克期按<strong>第三军医大学公式</strong>补液，监测尿量等指标）。</li><li class="sub-item">尽快保护并修复烧伤创面（早期清创、合理选用包扎/暴露疗法，深度烧伤适时<strong>切痂植皮</strong>）。</li><li class="sub-item"><strong>积极防治创面及全身性感染</strong>，合理规范使用抗感染药物并常规预防破伤风。</li><li class="sub-item"><strong>维持水电解质酸碱内环境稳定与重要脏器功能</strong>，加强早期营养支持与对症处理。</li><li class="sub-item"><strong>全程重视瘢痕防治、形态与功能康复及心理干预</strong>。</li></ul>
+</div>
+
 <ul>
   <li><div class="point-lead"><strong>烧伤治疗六原则</strong>：</div><ul class="sub-points"><li class="sub-item">① 迅速终止损伤、保气道与冷疗</li><li class="sub-item">② 抗应激抗炎与液体复苏</li><li class="sub-item">③ 尽快修复创面</li><li class="sub-item">④ 防治创面及全身感染、合理用药</li><li class="sub-item">⑤ 维护内环境与脏器功能、营养支持</li><li class="sub-item">⑥ 重视形态、功能与心理康复。</li></ul></li>
   <li><strong>现场急救三步</strong>：
@@ -4766,7 +5252,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
         <span class="stat-chip">精华二创版 · 零废话知识主干</span>
         <span class="stat-chip">13 个主干模块</span>
         <span class="stat-chip">17 幅精选医学插图</span>
-        <span class="stat-chip">融合天天师兄脉络与串讲</span>
+        <span class="stat-chip">【背诵】历年大题/名解 6 题</span>
       </div>
     </section>
           <article class="reading-card">
@@ -4918,9 +5404,20 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 
 <figure class="study-fig"><div class="fig-img-wrap"><img src="assets/figures/06/fig_11_lma_position.png" style="max-height:292px;" alt="喉罩通气道（LMA）在咽喉部的正确位置示意图" loading="lazy"></div><figcaption><span class="fig-pill">图 6-8</span><span class="fig-cap-text">喉罩通气道（LMA）在咽喉部的正确位置示意图</span><span class="fig-src">来源：人卫第10版《外科学》第十五章 图15-7</span></figcaption></figure>
 
-<h2 id="ch06-sec-3">三、全身麻醉药：吸入、静脉、肌松与阿片类镇痛药</h2>
+<h2 id="ch06-sec-3" data-has-recite="true">三、全身麻醉药：吸入、静脉、肌松与阿片类镇痛药</h2>
 <p>全身麻醉是经呼吸道或静脉/肌注给药产生的<strong>完全可逆</strong>的中枢神经抑制状态，包含四要素：<strong>镇静（意识消失与遗忘）、镇痛、肌松、自主神经反射抑制</strong>。</p>
-<h3>1. 吸入麻醉药：药代动力学、三大核心参数与药物对比</h3>
+<h3 data-has-recite="true">1. 吸入麻醉药：药代动力学、三大核心参数与药物对比 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R23" data-recite="true" data-chapter="06">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">最低肺泡有效浓度（MAC）（名词解释）</span>
+    <span class="recite-src">★ 往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书499（WMU21级名解第19题★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span>在一个大气压下，某种吸入麻醉药与纯氧同时吸入时，能使<strong> 50%</strong> 的病人在切皮时不发生体动反应的肺泡药物浓度，称为<strong>最低肺泡有效浓度（MAC）</strong>。</li><li class="sub-item"><span class="recite-pt-lead">药理意义：</span>MAC 反映吸入麻醉药的麻醉效能，MAC 值越小，药物脂溶性（<strong>油/气分配系数</strong>）越高，麻醉效能越强。</li><li class="sub-item"><span class="recite-pt-lead">易混对比：</span>可控性与<strong>血/气分配系数</strong>相关（越低则诱导与苏醒越快），而麻醉强度看 MAC 与<strong>油/气分配系数</strong>。</li></ul>
+</div>
+
 <ul>
   <li><strong>转运规律</strong>：肺泡气 → 血液 → 富血运脏器（VRG，含大脑迅速平衡）→ 肌肉（慢）→ 脂肪（最慢）；停药后绝大部分以原形经肺反向呼出。<strong>促进肺泡药物浓度迅速上升的五大因素</strong>：肺泡通气量增大（通气效应）、吸入浓度增高（浓度效应）、<strong>血/气分配系数低</strong>、心排血量较低、肺泡-静脉血分压差小。</li>
   <li><strong>三大核心理化参数</strong>：
@@ -5072,8 +5569,30 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   <li><div class="point-lead"><strong>阿片受体功能</strong>：</div><ul class="sub-points sub-dotted"><li class="sub-item"><strong>μ 受体</strong>（强镇痛、呼吸抑制、缩瞳、欣快成瘾）</li><li class="sub-item"><strong>κ 受体</strong>（镇痛镇静、无缩瞳、呼吸抑制轻且有封顶效应）</li><li class="sub-item"><strong>δ 受体</strong>（调节 μ 及平滑肌）</li><li class="sub-item"><strong>σ 受体</strong>（致幻觉、无镇痛）。阿片类过量致呼吸抑制特效拮抗药为<strong>纳洛酮</strong>。</li></ul></li>
   <li><div class="point-lead"><strong>五种常用药要点</strong>：</div><ul class="sub-points"><li class="sub-item">① <strong>吗啡</strong>：镇静镇痛强、明显抑呼吸、释组胺致支气管痉挛、扩血管降压</li><li class="sub-item">② <strong>哌替啶</strong>：解平滑肌痉挛、轻度抑心肌和呼吸，<strong>2 岁以内小儿禁用</strong></li><li class="sub-item">③ <strong>芬太尼</strong>：镇痛为吗啡 <strong>75～125 倍</strong>（约 100 倍）、持续 30 min、循环稳适心血管手术，注意心动过缓与胸壁肌僵</li><li class="sub-item">④ <strong>瑞芬太尼</strong>：<strong>超短效</strong>（停药 5～8 min 恢复自主呼吸、易致低血压心动过缓与肌强直），因镇痛消退极快，<strong>停药前须桥接中长效镇痛或硬膜外镇痛</strong></li><li class="sub-item">⑤ <strong>舒芬太尼</strong>：镇痛为芬太尼 <strong>5～10 倍</strong>、时程约 2 倍、循环干扰最小，最适心血管手术。</li></ul></li>
 </ul>
-<h2 id="ch06-sec-4">四、全身麻醉的实施、深度判断与并发症防治</h2>
-<h3>1. 全麻诱导、维持与苏醒</h3>
+<h2 id="ch06-sec-4" data-has-recite="true">四、全身麻醉的实施、深度判断与并发症防治 <span class="recite-badge">【背诵】</span></h2>
+<div class="recite-box" id="recite-R24" data-recite="true" data-chapter="06">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">全身麻醉（名词解释）</span>
+    <span class="recite-src">★ 往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书499（WMU21级名解第18题★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span><strong>麻醉药经呼吸道吸入、静脉或肌内注射进入体内</strong>，产生中枢神经系统可逆性抑制的麻醉方法。</li><li class="sub-item"><span class="recite-pt-lead">四大临床特征：</span><strong>意识（神志）消失、全身痛觉丧失、遗忘、反射抑制以及一定程度的骨骼肌松弛。</strong></li><li class="sub-item"><span class="recite-pt-lead">安全前提：</span><strong>上述抑制作用必须完全可逆</strong>，且需全程维护气道通畅与呼吸循环稳定。</li></ul>
+</div>
+
+<h3 data-has-recite="true">1. 全麻诱导、维持与苏醒 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R25" data-recite="true" data-chapter="06">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">复合麻醉（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书499（WMU21级名解第17题）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义（第 10 版教材）：</span><strong>指同时或先后联合应用两种及两种以上的全麻药和</strong>（或）麻醉方法，彼此取长补短以达到最佳临床麻醉效果。</li><li class="sub-item"><span class="recite-pt-lead">临床优势：</span><strong>既能发挥各药物与方法的镇静、镇痛、肌松优点</strong>，又能减少单一药物用量及其毒副作用，使麻醉平稳、苏醒迅速。</li></ul>
+</div>
+
 <ul>
   <li><strong>诱导</strong>：分吸入诱导（小儿七氟烷）、静脉诱导（先面罩<strong>吸纯氧 2～3 min</strong> 预氧去氮 → 静注静脉全麻药 → 意识消失后给肌松药 → 插管机控通气）及静吸复合诱导。<strong>饱胃急诊必须全麻时采用快速顺序诱导（RSI）</strong>：充分预氧 + 速推丙泊酚与琥珀胆碱（或 1.0～1.5 mg/kg 罗库溴铵）+ 压迫环状软骨 + 尽量不面罩正压通气 + 迅速插管。</li>
   <li><strong>维持</strong>：吸入维持（挥发药须用专用蒸发器）、<strong>全静脉麻醉（TIVA）</strong>（短效静脉全麻药+阿片+肌松平衡复合，可用<strong>靶控输注 TCI</strong> 按药代/药效精准控血浆或效应室浓度）及静吸复合麻醉。</li>
@@ -5255,8 +5774,19 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   <li><div class="point-lead"><strong>LAST 标准化急救流程</strong>：</div><ul class="sub-points"><li class="sub-item">① <strong>立即停药、保持气道通畅并高流量吸氧</strong></li><li class="sub-item">② <strong>抗惊厥</strong>：轻度/止惊静注<strong>地西泮 0.1 mg/kg</strong> 或<strong>咪达唑仑 3～5 mg</strong>（反复抽搐追加咪达唑仑或丙泊酚 1～2 mg/kg；<strong>有气管插管条件</strong>下抽搐不止予<strong>琥珀胆碱 1～2 mg/kg</strong> 控制呼吸）</li><li class="sub-item">③ <strong>稳循环</strong>：低血压予去甲肾上腺素+补液，心动过缓予阿托品，心搏骤停立即 CPCR</li><li class="sub-item">④ <strong>特效解毒——20% 脂肪乳剂</strong>：<strong>负荷量 1.5 ml/kg 静推持续 1 min，维持量 0.25 ml/(kg·min)</strong> 持续输注至循环稳定后 10 min（对布比卡因等长效脂溶性局麻药尤为有效）。</li></ul></li>
   <li><div class="point-lead"><strong>过敏反应 vs 肾上腺素反应鉴别</strong>：</div><ul class="sub-points"><li class="sub-item">① <strong>过敏反应</strong>（酯类多见、同型交叉）：极小剂量即发<strong>荨麻疹、咽喉水肿、支气管痉挛、低血压、血管神经性水肿</strong>（皮肤/呼吸/循环三系统现 ≥2 项立即诊断）→ 停药、保气道吸氧、扩容升压、糖皮质激素+抗组胺药；<strong>局麻药皮试假阳性率达 40%，不作常规皮试</strong>，酯类过敏改选酰胺类。</li><li class="sub-item">② <strong>肾上腺素反应</strong>：面色苍白、烦躁、心悸、气短、恶心呕吐、<strong>血压升高</strong>（与过敏/中毒之低血压截然相反）。</li></ul></li>
 </ul>
-<h2 id="ch06-sec-6">六、常用局部麻醉技术与周围神经阻滞</h2>
-<h3>1. 表面麻醉与局部浸润麻醉</h3>
+<h2 id="ch06-sec-6" data-has-recite="true">六、常用局部麻醉技术与周围神经阻滞</h2>
+<h3 data-has-recite="true">1. 表面麻醉与局部浸润麻醉 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R26" data-recite="true" data-chapter="06">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">表面麻醉（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书476（名解回忆）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span><strong>将穿透力强的局部麻醉药施用于黏膜表面</strong>，透过黏膜阻滞位于黏膜下的神经末梢，产生黏膜无痛的局麻方法。</li><li class="sub-item"><span class="recite-pt-lead">常用药物与限量：</span>常用<strong>丁卡因</strong>（一次限量<strong> 40 mg</strong>）或<strong>利多卡因</strong>（一次限量<strong> 100 mg</strong>），<strong>普鲁卡因</strong>穿透力弱不用于表面麻醉。</li><li class="sub-item"><span class="recite-pt-lead">临床应用：</span><strong>常用于眼、鼻、咽喉、气管支气管及尿道等黏膜表浅检查与手术</strong>。</li></ul>
+</div>
+
 <ul>
   <li><strong>表面麻醉</strong>：用强穿透力局麻药（<strong>1%～2% 丁卡因</strong>或 <strong>2%～4% 利多卡因</strong>；眼角结膜柔嫩用 <strong>0.5%～1% 丁卡因</strong>）滴、涂、喷、灌于黏膜表面；适于眼、鼻、咽喉气管、环甲膜穿刺及尿道检查。</li>
   <li><strong>局部浸润麻醉与区域阻滞</strong>：0.5% 普鲁卡因或 0.25%～0.5% 利多卡因沿切口逐层浸润（肿块切除术绕四周与底部注药称<strong>区域阻滞</strong>，避免刺破肿瘤）。要点：需一定容积张力、防超量降浓度、<strong>每次注药前回抽</strong>、<strong>实质脏器与脑组织无痛觉不注药</strong>。</li>
@@ -5346,7 +5876,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
     </tr>
   </tbody>
 </table></div>
-<h2 id="ch06-sec-9">九、硬膜外阻滞、骶管麻醉与腰硬联合麻醉（CSEA）</h2>
+<h2 id="ch06-sec-9" data-has-recite="true">九、硬膜外阻滞、骶管麻醉与腰硬联合麻醉（CSEA）</h2>
 <h3>1. 硬膜外间隙阻滞：作用途径、常用药物、试验剂量与平面调节</h3>
 <ul>
   <li><div class="point-lead"><strong>作用途径</strong>：</div><ul class="sub-points"><li class="sub-item">① 经蛛网膜绒毛入根部蛛网膜下腔</li><li class="sub-item">② 渗出椎间孔行椎旁阻滞</li><li class="sub-item">③ 直接透硬脊膜与蛛网膜产生“延迟脊麻”。</li></ul></li>
@@ -5354,7 +5884,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   <li><strong>常用药物与试验剂量铁律</strong>：1.5%～2% 利多卡因（维持约 1 h）、0.5%～0.75% 布比卡因（2～3 h）、0.75% 罗哌卡因（约 3.5 h）。每次注药前<strong>反复回抽无血无 CSF</strong>，先注<strong>试验剂量 2% 利多卡因 3～5 ml 观察 5～10 min</strong>（5 min 内现截断平面+下肢无力+血压降即误入蛛网膜下腔，立即停药抢救）；确认无误再给追加量（试验量+追加量=初量），二次追加为初量的 1/2～2/3。</li>
   <li><strong>麻醉平面调节（节段性阻滞）</strong>：核心为<strong>穿刺间隙高低与局麻药容积</strong>，次为导管方向（向头/尾）、注药方式（集中＞分次；扩散度颈＞胸＞腰）及病人因素（老年、动脉硬化、妊娠、脱水、衰弱者范围变广须减量）。</li>
 </ul>
-<h3>2. 硬膜外麻醉并发症防治</h3>
+<h3 data-has-recite="true">2. 硬膜外麻醉并发症防治 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R27" data-recite="true" data-chapter="06">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">全脊髓麻醉（名词解释）</span>
+    <span class="recite-src">★ 往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书494（2024真题名解）+ 小红书499（WMU21级名解第16题★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span><strong>是硬膜外麻醉最严重的并发症</strong>，指硬膜外穿刺或置管误入蛛网膜下腔，导致大部分或全部局麻药意外注入脑脊液中，使全部脊神经被阻滞的现象。</li><li class="sub-item"><span class="recite-pt-lead">危急表现：</span><strong>注药后数分钟内迅速出现全脊神经支配区痛觉消失、血压骤降、意识丧失</strong>、呼吸停止，若抢救不及时可致心搏骤停。</li><li class="sub-item"><span class="recite-pt-lead">抢救与预防：</span>立即气管插管人工控制呼吸、快速扩容及血管活性药升压维持循环；预防关键为回抽无脑脊液并严格先给<strong>硬膜外试验剂量</strong>（<strong>3～5 ml</strong>）观察<strong> 5 分钟</strong>。</li></ul>
+</div>
+
 <div class="table-wrap"><table>
   <thead>
     <tr>
@@ -5457,8 +5998,19 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   <li><strong>保持呼吸道通畅</strong>：肥胖、高龄、吸烟、肺病、俯卧位、胸上腹手术、大剂量阿片及残余肌松为上气道梗阻高危因素，及时吸氧、托颌、置通气道或再插管。</li>
   <li><div class="point-lead"><strong>术后四大心血管事件病因</strong>：</div><ul class="sub-points"><li class="sub-item">① <strong>低血压</strong>：低血容量（查 Hb/Hct 除外内出血）、静脉回流障碍（机通/张力气胸/心包压塞）、血管张力降（椎管麻/过敏/肾上腺皮质低下/复温）、心源性（心衰/心梗/肺栓塞）</li><li class="sub-item">② <strong>高血压</strong>：<strong>疼痛、膀胱尿潴留</strong>、躁动、缺氧/高碳酸血症、颅高压、低体温、停降压药</li><li class="sub-item">③ <strong>心律失常</strong>：缺氧、高碳酸、疼痛、<strong>低钾血症</strong>、心肌缺血、酸碱失衡</li><li class="sub-item">④ <strong>心肌缺血</strong>：SIRS、低氧、重度贫血、心动过速、血压剧烈波动。</li></ul></li>
 </ul>
-<h2 id="ch06-sec-11">十一、重症监测治疗（ICU）、氧动力学与机械通气</h2>
-<h3>1. ICU 体系、核心生命支持与循环/灌注监测</h3>
+<h2 id="ch06-sec-11" data-has-recite="true">十一、重症监测治疗（ICU）、氧动力学与机械通气</h2>
+<h3 data-has-recite="true">1. ICU 体系、核心生命支持与循环/灌注监测 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R28" data-recite="true" data-chapter="06">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">重症监测治疗病房（ICU）（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书499（WMU21级名解第20题，已按第10版教材校准）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span><strong>重症监测治疗病房</strong>（intensive care unit，ICU）是集中监护和救治重症病人的专门病区单元。</li><li class="sub-item"><span class="recite-pt-lead">收治对象与工作内容：</span><strong>针对各种原因导致一个及以上器官与系统功能障碍、危及生命或具潜在高</strong>危因素的病人，应用先进诊断、监测与生命支持技术进行连续动态定性/定量评估与目标导向治疗。</li></ul>
+</div>
+
 <ul>
   <li><strong>概念与配置</strong>：重症医学（CCM）与重症监测治疗病房（ICU，分综合 ICU 及 NICU/CCU/RICU/EICU/PICU），床位占全院 <strong>2%～8%</strong>，护床比 <strong>3～4 : 1</strong>。四大高级生命支持：<strong>IABP</strong>（降外周阻力、增冠脉血供）、<strong>CRRT</strong>（重度高钾、水中毒、重度代酸、心衰、高 BUN）、<strong>呼吸机</strong>（通气障 COPD、换气障 ARDS、术后支持）、<strong>ECMO</strong>（长时间体外循环替代心肺）。</li>
   <li><strong>ICU 监测五大目的</strong>：早发现高危因素及时干预、连续评器官功能、评原发病重度与预后、指导诊鉴、指导<strong>早期目标导向治疗（EGDT）</strong>。</li>
@@ -5620,7 +6172,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
         <span class="stat-chip">精华二创版 · 零废话知识主干</span>
         <span class="stat-chip">10 个主干模块</span>
         <span class="stat-chip">14 幅精选医学插图</span>
-        <span class="stat-chip">融合天天师兄脉络与串讲</span>
+        <span class="stat-chip">【背诵】历年大题/名解 2 题</span>
       </div>
     </section>
           <article class="reading-card">
@@ -5926,7 +6478,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   <li><strong>传统手术时机达标指标</strong>：情绪稳定、睡眠良好、体重增加、<strong>脉率 ＜ 90 次/分</strong>、<strong>BMR ＜ +20%</strong>（结合甲功及整体手术风险评估）。</li>
   <li><div class="point-lead"><strong>术中与术后护理要点</strong>：</div><ul class="sub-points sub-dotted"><li class="sub-item">常规采用<strong>气管内插管全身麻醉</strong></li><li class="sub-item">操作轻柔、彻底止血</li><li class="sub-item">术后取<strong>半卧位</strong>（利呼吸与切口积血引流），严密监测体温、脉搏、呼吸、血压</li><li class="sub-item">对行<strong>双侧次全切除术</strong>者，术后继续服复方碘化钾溶液（每次 10 滴 tid 共 1 周，或自 16 滴 tid 逐日每次减 1 滴，7～10 日停用）。</li></ul></li>
 </ul>
-<h2 id="ch07-sec-4">四、甲状腺手术术后五大并发症鉴别与急救</h2>
+<h2 id="ch07-sec-4" data-has-recite="true">四、甲状腺手术术后五大并发症鉴别与急救 <span class="recite-badge">【背诵】</span></h2>
+<div class="recite-box" id="recite-R29" data-recite="true" data-chapter="07">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">甲状腺危象（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书494（2024真题名解）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span>是甲亢手术后最危重的并发症，多因术前准备不充分、甲亢症状未完全控制及手术应激诱发大量甲状腺激素释放入血所致，多发生在术后<strong> 12～36 小时</strong>内。</li><li class="sub-item"><span class="recite-pt-lead">典型临床表现：</span>高热（&gt;<strong>39℃</strong>）、脉快（&gt;<strong>120 次/分</strong>）、大汗、烦躁谵妄甚至昏迷，常伴呕吐、水泻，病情凶险、病死率高。</li><li class="sub-item"><span class="recite-pt-lead">急救核心：</span>立即予碘剂抑制激素释放、<strong>β 受体阻滞剂</strong>降心率、<strong>氢化可的松</strong>抗应激、物理降温/冬眠合剂及吸氧补液支持。</li></ul>
+</div>
+
 <div class="table-wrap"><table>
   <thead>
     <tr>
@@ -6178,8 +6741,19 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 </ul>
 <h4>（4）放射性 ¹³¹I 治疗（分化型甲状腺癌专用）</h4>
 <div class="point-group"><div class="point-lead">利用分化型甲状腺癌细胞具备摄碘能力，借助 ¹³¹I 发射的 <strong>β 射线</strong>电离辐射破坏残余腺体及癌灶。三大治疗目的：</div><ul class="sub-points"><li class="sub-item">① <strong>清甲治疗</strong>（清除术后残留正常甲状腺组织，使 TSH 升高后转移灶更易摄碘显像）</li><li class="sub-item">② <strong>辅助治疗</strong>（清除影像学未证实的潜在隐匿转移或残留灶）</li><li class="sub-item">③ <strong>清灶治疗</strong>（治疗已证实且无法手术切除的局部或远处转移灶）。<strong>髓样癌及未分化癌不摄碘，¹³¹I 及 TSH 抑制治疗均无效。</strong></li></ul></div>
-<h2 id="ch07-sec-8">八、常见颈部肿块与颈淋巴结结核</h2>
-<h3>1. 颈部肿块三大病因、分区定位与检查思路</h3>
+<h2 id="ch07-sec-8" data-has-recite="true">八、常见颈部肿块与颈淋巴结结核</h2>
+<h3 data-has-recite="true">1. 颈部肿块三大病因、分区定位与检查思路 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R30" data-recite="true" data-chapter="07">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">常见颈部肿块的分类与鉴别思路</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书476大题 + 小红书472</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">三大病因分类：</span>肿瘤性（约占非甲状腺颈部肿块的<strong> 80%</strong>，含转移癌、恶性淋巴瘤、甲状腺/涎腺肿瘤、神经鞘瘤等）、炎症性（急慢性淋巴结炎、颈淋巴结结核、化脓性感染）、先天性（甲状舌管囊肿、鳃裂囊肿、囊状淋巴管瘤）。</li><li class="sub-item"><span class="recite-pt-lead">Skandalakis“80% 规律”：</span>非甲状腺颈部肿块中约<strong> 80%</strong> 为肿瘤；肿瘤中约<strong> 80%</strong> 为恶性；恶性中约<strong> 80%</strong> 为转移癌；转移癌中约<strong> 80%</strong> 原发灶位于锁骨以上（鼻咽、口腔、喉、甲状腺等）。</li><li class="sub-item"><span class="recite-pt-lead">病程“7 字规律”：</span>病程 7 天多为炎症性，<strong>7 个月</strong>多为肿瘤性，7 年多为先天性畸形。</li><li class="sub-item"><span class="recite-pt-lead">解剖定位鉴别：</span>颈前正中线随吞咽/伸舌移动多见甲状腺肿物或甲状舌管囊肿；胸锁乳突肌前缘见鳃裂囊肿、颈动脉体瘤；颈侧/锁骨上区见淋巴结结核或转移癌（左锁骨上 <strong>Virchow 淋巴结</strong>常提示胃肠道恶性肿瘤转移）。</li><li class="sub-item"><span class="recite-pt-lead">检查路径：</span><strong>先详问病史与全面查体</strong>（含鼻咽喉口腔），首选高频超声，必要时行增强 CT/MRI 及细针穿刺细胞学（FNAC）或淋巴结活检明确病理。</li></ul>
+</div>
+
 <ul>
   <li><div class="point-lead"><strong>三大病因</strong>：</div><ul class="sub-points"><li class="sub-item">① <strong>肿瘤</strong>（原发良性如甲状腺腺瘤/血管瘤，原发恶性如甲状腺癌/恶性淋巴瘤/唾液腺癌；转移性癌）</li><li class="sub-item">② <strong>炎症</strong>（急慢性淋巴结炎、淋巴结结核、软组织感染）</li><li class="sub-item">③ <strong>先天性畸形</strong>（甲状舌管囊肿或瘘、胸腺咽管囊肿或瘘、囊状淋巴管瘤/囊状水瘤、皮样囊肿）。</li></ul></li>
   <li><strong>检查诊断思路</strong>：详询年龄/病程/增速/疼痛/感染与全身症状 → 查体定位（部位、数目、大小、质地、边界、活动度、压痛及与吞咽/伸舌关系） → 沿淋巴引流区追查原发灶 → 优先选择超声、增强 CT/MRI 与细针穿刺（怀疑恶性肿瘤的成人颈部肿块<strong>不宜盲目直接切开活检</strong>）。</li>
@@ -6383,7 +6957,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
         <span class="stat-chip">精华二创版 · 零废话知识主干</span>
         <span class="stat-chip">10 个主干模块</span>
         <span class="stat-chip">12 幅精选医学插图</span>
-        <span class="stat-chip">融合天天师兄脉络与串讲</span>
+        <span class="stat-chip">【背诵】历年大题/名解 1 题</span>
       </div>
     </section>
           <article class="reading-card">
@@ -6864,7 +7438,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   </tbody>
 </table></div>
 <div class="callout-trap"><div class="point-lead"><strong>【高频考坑】两处经典易混点：</strong></div><ul class="sub-points"><li class="sub-item">① <strong>髓样癌</strong>的归类看有无大量淋巴细胞浸润：<strong>伴大量淋巴细胞浸润 = 浸润性特殊癌</strong>；无大量淋巴细胞浸润 = 浸润性非特殊癌</li><li class="sub-item">② <strong>Luminal B 型并不等同于 HER2 阳性</strong>，ER/PR 阳性且 HER2 阴性但 Ki-67 增殖活性高者同样属于 Luminal B 型。</li></ul></div>
-<h2 id="ch08-sec-7">七、乳腺癌的手术治疗与腋窝管理</h2>
+<h2 id="ch08-sec-7" data-has-recite="true">七、乳腺癌的手术治疗与腋窝管理</h2>
 <h3>1. 治疗总原则与术式对比</h3>
 <p>采用<strong>以手术治疗为主的综合治疗</strong>（局部治疗：手术 + 放疗；全身治疗：化疗 + 内分泌 + 靶向 + 免疫）。早期乳腺癌首选手术；全身情况差、严重器质性疾病不能耐受手术者禁忌。手术理念已由“保命”→“保功能”→“保美容”（整形修复与即刻/后期重建，含假体植入物与自体组织重建；腔镜手术切口微小隐蔽）。</p>
 <div class="table-wrap"><table>
@@ -6904,7 +7478,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 
 <figure class="study-fig"><div class="fig-img-wrap"><img src="assets/figures/08/fig_11_oncoplastic_bcs.png" style="max-height:315px;" alt="乳腺癌保乳整形手术操作示意图" loading="lazy"></div><figcaption><span class="fig-pill">图 8-10</span><span class="fig-cap-text">乳腺癌保乳整形手术操作示意图</span><span class="fig-src">来源：教师课件《乳腺疾病》</span></figcaption></figure>
 
-<h3>2. 前哨淋巴结活检（SLNB）与腋窝淋巴结清扫原则</h3>
+<h3 data-has-recite="true">2. 前哨淋巴结活检（SLNB）与腋窝淋巴结清扫原则 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R31" data-recite="true" data-chapter="08">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">前哨淋巴结（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书494（2024真题名解）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span><strong>指原发恶性肿瘤</strong>（最典型如乳腺癌）经淋巴途径转移时，最先接受肿瘤区域淋巴液引流、最早可能发生癌转移的第一站淋巴结（1 枚或数枚）。</li><li class="sub-item"><span class="recite-pt-lead">临床意义：</span>对临床腋窝淋巴结阴性（cN0）的早期乳腺癌施行<strong>前哨淋巴结活检（SLNB）</strong>，若病理阴性则可安全豁免<strong>腋窝淋巴结清扫（ALND）</strong>，显著减少上肢淋巴水肿等并发症。</li></ul>
+</div>
+
 <ul>
   <li><strong>前哨淋巴结定义</strong>：接受乳腺癌原发灶淋巴引流的<strong>第一站淋巴结</strong>，通过示踪剂定位切除活检以判断腋窝转移状态。</li>
   <li><strong>腋窝处理决策链</strong>：
@@ -7044,7 +7629,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
         <span class="stat-chip">精华二创版 · 零废话知识主干</span>
         <span class="stat-chip">9 个主干模块</span>
         <span class="stat-chip">11 幅精选医学插图</span>
-        <span class="stat-chip">融合天天师兄脉络与串讲</span>
+        <span class="stat-chip">【背诵】历年大题/名解 1 题</span>
       </div>
     </section>
           <article class="reading-card">
@@ -7412,7 +7997,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 <ul>
   <li><strong>慢性附睾炎</strong>：多由急性迁延而来，阴囊长期坠胀休息好转，附睾局限增厚与睾丸界清，双侧纤维化阻塞附睾小管可致<strong>梗阻性无精不育</strong>；治疗以抗感染、理疗热敷及同步治慢性前列腺炎为主，<strong>一般不作附睾切除</strong>（仅局部剧痛反复发作影响生活工作者考虑切除）。</li>
 </ul>
-<h2 id="ch09-sec-5">五、泌尿系结核：发病机制、病理演变与临床表现</h2>
+<h2 id="ch09-sec-5" data-has-recite="true">五、泌尿系结核：发病机制、病理演变与临床表现</h2>
 <h3>1. 概论与传播途径</h3>
 <ul>
   <li>泌尿、男生殖系结核是全身结核的一部分，最主要为<strong>肾结核</strong>，绝大多数起源于<strong>肺结核</strong>（少数继发于骨关节或消化道结核），常在肺结核发病或愈合后 <strong>3～10 年</strong>甚至更久方现症状。</li>
@@ -7422,7 +8007,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 
 <figure class="study-fig"><div class="fig-img-wrap"><img src="assets/figures/09/fig_07_gu_tb_pathogenesis.png" style="max-height:369px;" alt="泌尿、男生殖系统结核的发病机制与自肾向下播散途径（肺结核→血行→肾皮质→肾髓质→输尿管→膀胱→生殖系）" loading="lazy"></div><figcaption><span class="fig-pill">图 9-6</span><span class="fig-cap-text">泌尿、男生殖系统结核的发病机制与自肾向下播散途径（肺结核→血行→肾皮质→肾髓质→输尿管→膀胱→生殖系）</span><span class="fig-src">来源：人卫第10版《外科学》第五十二章 图52-4</span></figcaption></figure>
 
-<h3>2. 病理肾结核 → 临床肾结核与晚期病理结局</h3>
+<h3 data-has-recite="true">2. 病理肾结核 → 临床肾结核与晚期病理结局 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R32" data-recite="true" data-chapter="09">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">肾自截（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书494（2024真题名解）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span>晚期肾结核时，全肾发生广泛干酪样坏死及钙化（呈<strong>“油灰肾”</strong>），同时输尿管因结核病变发生纤维化完全闭塞，含结核分枝杆菌的尿液不能进入膀胱，膀胱继发结核反而逐渐好转、膀胱刺激症状缓解甚至消失、尿检趋于正常，称为<strong>“肾自截”</strong>。</li><li class="sub-item"><span class="recite-pt-lead">核心陷阱：</span><strong>肾自截</strong>并非肾结核自愈，病肾实质内仍存活大量结核分枝杆菌且已完全丧失肾功能，仍需规范抗结核后行病肾切除术。</li></ul>
+</div>
+
 <div class="table-wrap"><table>
   <thead>
     <tr>
@@ -7688,7 +8284,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
         <span class="stat-chip">精华二创版 · 零废话知识主干</span>
         <span class="stat-chip">9 个主干模块</span>
         <span class="stat-chip">16 幅精选医学插图</span>
-        <span class="stat-chip">融合天天师兄脉络与串讲</span>
+        <span class="stat-chip">【背诵】历年大题/名解 1 题</span>
       </div>
     </section>
           <article class="reading-card">
@@ -8003,7 +8599,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 
 <figure class="study-fig"><div class="fig-img-wrap"><img src="assets/figures/10/fig_10_calyceal_stone_progression.png" style="max-height:270px;" alt="肾盏结石发展与继发肾盂积水、肾实质萎缩示意图" loading="lazy"></div><figcaption><span class="fig-pill">图 10-11</span><span class="fig-cap-text">肾盏结石发展与继发肾盂积水、肾实质萎缩示意图</span><span class="fig-src">来源：人卫第10版《外科学》第五十四章 图54-2</span></figcaption></figure>
 
-<h2 id="ch10-sec-5">五、上尿路结石：临床表现、并发症与影像学诊断</h2>
+<h2 id="ch10-sec-5" data-has-recite="true">五、上尿路结石：临床表现、并发症与影像学诊断 <span class="recite-badge">【背诵】</span></h2>
+<div class="recite-box" id="recite-R33" data-recite="true" data-chapter="10">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">病例分析</span>
+    <span class="recite-title">右侧输尿管结石的诊断、检查与治疗</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书476（病例题回忆）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">诊断依据：</span><strong>典型表现为突发右侧腰腹部阵发性剧烈绞痛并向下腹、腹股沟及会阴部放</strong>射，伴镜下或肉眼血尿、恶心呕吐；结石位于壁段可伴尿频尿急尿痛；右肾区叩击痛阳性。</li><li class="sub-item"><span class="recite-pt-lead">首选与确诊检查：</span>泌尿系超声为首选筛查手段（见肾积水及结石强回声伴声影）；<strong>非增强螺旋 CT（NCCT）</strong>为诊断金标准（可发现所有成分结石包括阴性结石）；辅以尿常规、肾功能、KUB+IVU 评估梗阻与分肾功能。</li><li class="sub-item"><span class="recite-pt-lead">急诊止痛与解痉：</span><strong>肾绞痛急性期首选非甾体抗炎药</strong>（如双氯芬酸/吲哚美辛）联合解痉药（如坦索罗辛/山莨菪碱），必要时予阿片类镇痛。</li><li class="sub-item"><span class="recite-pt-lead">感染梗阻急诊红线：</span>若合并高热寒战（梗阻性脓肾/尿源性脓毒症），严禁立即碎石，须先广谱抗感染并紧急置入<strong>双 J 管</strong>（输尿管支架）或<strong>经皮肾穿刺造瘘</strong>引流减压。</li><li class="sub-item"><span class="recite-pt-lead">按结石大小与部位分层排石/碎石：</span>直径 &lt;<strong>0.6 cm</strong> 且表面光滑、无明显梗阻感染者予多饮水 + α 受体阻滞剂药物排石；中上段结石可行<strong>体外冲击波碎石（ESWL）</strong>或输尿管软/硬镜碎石（URS/RIRS）；中下段或嵌顿/较大结石首选<strong>输尿管镜碎石取石术（URS）</strong>。</li></ul>
+</div>
+
 <h3>1. 临床表现与严重并发症</h3>
 <ul>
   <li><strong>四大症状（最主要为疼痛与血尿）</strong>：
@@ -8265,7 +8872,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
         <span class="stat-chip">精华二创版 · 零废话知识主干</span>
         <span class="stat-chip">8 个主干模块</span>
         <span class="stat-chip">12 幅精选医学插图</span>
-        <span class="stat-chip">融合天天师兄脉络与串讲</span>
+        
       </div>
     </section>
           <article class="reading-card">
@@ -8284,7 +8891,9 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 </section>
 
       <div class="note-body">
-        <h2 id="ch11-sec-1">一、肾细胞癌（RCC）：病理、临床表现、分期与治疗</h2>
+        
+<div class="recite-empty-banner">本章暂无 WMU21 级大题或往届真题回忆收录的【背诵】大题（均为选择/理解核心考点）；关闭顶部「只看【背诵】」即可浏览全章精讲。</div>
+<h2 id="ch11-sec-1">一、肾细胞癌（RCC）：病理、临床表现、分期与治疗</h2>
 <h3>1. 流行病学、病因与病理</h3>
 <ul>
   <li><strong>概述</strong>：起源于<strong>肾小管上皮细胞</strong>，占成人恶性肿瘤的 3%～5%、<strong>肾恶性肿瘤的 85%</strong>。高发年龄 <strong>50～70 岁</strong>，男女比约 3∶2，多为单发（双侧占 2%）。</li>
@@ -8696,7 +9305,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
         <span class="stat-chip">精华二创版 · 零废话知识主干</span>
         <span class="stat-chip">9 个主干模块</span>
         <span class="stat-chip">5 幅精选医学插图</span>
-        <span class="stat-chip">融合天天师兄脉络与串讲</span>
+        <span class="stat-chip">【背诵】历年大题/名解 2 题</span>
       </div>
     </section>
           <article class="reading-card">
@@ -8715,7 +9324,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 </section>
 
       <div class="note-body">
-        <h2 id="ch12-sec-1">一、泌尿、男生殖系统外科解剖与核心症状学</h2>
+        <h2 id="ch12-sec-1" data-has-recite="true">一、泌尿、男生殖系统外科解剖与核心症状学</h2>
 <h3>1. 高频外科应用解剖与尿路梗阻“安全阀”机制</h3>
 <ul>
   <li><strong>肾蒂排列关系</strong>：自前向后依次为<strong>肾静脉 → 肾动脉 → 肾盂末端</strong>；自上而下依次为<strong>肾动脉 → 肾静脉 → 肾盂末端</strong>。左肾静脉较长，跨腹主动脉前方并收集<strong>左侧生殖静脉与左肾上腺静脉</strong>（右肾上腺静脉直接汇入下腔静脉）。</li>
@@ -8730,7 +9339,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   </li>
   <li><div class="point-lead"><strong>尿路梗阻肾内“安全阀”机制</strong>：</div><ul class="sub-points sub-dotted"><li class="sub-item">正常肾盂压约 <strong>10 cmH<sub>2</sub>O</strong></li><li class="sub-item">梗阻致肾盂压升至 <strong>25 cmH<sub>2</sub>O</strong>（相当于肾小球有效滤过压）时肾小球停止滤过，尿液经<strong>肾盂-肾小管、肾盂-淋巴、肾盂-静脉、肾盂-肾窦</strong>四条反流途径外渗减压以短暂保护肾实质</li><li class="sub-item">若梗阻长期不解，高压压迫与缺血终致肾实质萎缩与肾衰竭。梗阻、感染、结石三者互为因果。</li></ul></li>
 </ul>
-<h3>2. 核心症状学：疼痛、下尿路症状与尿液改变</h3>
+<h3 data-has-recite="true">2. 核心症状学：疼痛、下尿路症状与尿液改变 <span class="recite-badge">【背诵】</span></h3>
+<div class="recite-box" id="recite-R34" data-recite="true" data-chapter="12">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">血尿的鉴别诊断（定位与病因思路）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书494（2024真题简答）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">先排除假性血尿：</span><strong>除外药物/食物染色</strong>（如利福平）、血红蛋白尿、肌红蛋白尿及月经/痔疮污染。</li><li class="sub-item"><span class="recite-pt-lead">内科 vs 外科血尿鉴别：</span><strong>尿红细胞形态以变形红细胞为主、伴管型与蛋白尿多为肾小球源性</strong>（内科）；均一正常形态红细胞或伴血块多为非肾小球源性（外科）。</li><li class="sub-item"><span class="recite-pt-lead">尿三杯试验定位：</span><strong>初始血尿</strong>提示前尿道病变；<strong>终末血尿</strong>提示膀胱三角区、膀胱颈或后尿道病变；<strong>全程血尿</strong>提示出血部位在膀胱及以上（肾、输尿管、膀胱）。</li><li class="sub-item"><span class="recite-pt-lead">伴随症状定病因（四大主线）：</span><strong>无痛性间歇性肉眼血尿</strong>高度警惕泌尿系肿瘤（膀胱癌、肾癌、肾盂癌）；血尿伴肾绞痛多见上尿路结石；<strong>终末血尿</strong>伴顽固膀胱刺激征与脓尿多见泌尿系结核或急性膀胱炎；外伤后血尿提示泌尿系损伤。</li><li class="sub-item"><span class="recite-pt-lead">血块形态与辅助检查：</span><strong>条索状血块提示上尿路出血</strong>；结合尿常规/尿培养、泌尿系超声、CTU 及膀胱镜检查明确最终病因。</li></ul>
+</div>
+
 <ul>
   <li><strong>泌尿系疼痛定位规律</strong>：肿瘤早期通常无痛，出现疼痛多提示晚期；绞痛与灼痛多源于梗阻或炎症。
     <ul>
@@ -8877,7 +9497,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   </li>
   <li><strong>术后引流与血肿警示</strong>：膀胱修补术后留置导尿管或耻骨上造瘘持续引流 <strong>2 周</strong>；合并骨盆骨折的<strong>盆腔血肿应尽量避免切开</strong>（防失去填塞效应致致命大出血与感染，难控出血选<strong>选择性盆腔血管栓塞</strong>）。</li>
 </ul>
-<h2 id="ch12-sec-5">五、男性尿道损伤：前尿道（球部）vs 后尿道（膜部）</h2>
+<h2 id="ch12-sec-5" data-has-recite="true">五、男性尿道损伤：前尿道（球部）vs 后尿道（膜部） <span class="recite-badge">【背诵】</span></h2>
+<div class="recite-box" id="recite-R35" data-recite="true" data-chapter="12">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">尿道损伤的诊断、辅助检查与治疗原则（前/后尿道对比）</span>
+    <span class="recite-src">★ 往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书476大题 + 小红书472（附前/后尿道损伤对比表★）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">总体治疗原则：</span><strong>抢救休克与危及生命的合并伤、引流尿液解除尿潴留、引流外渗尿液与血</strong>肿控制感染、恢复尿道连续性及防治尿道狭窄。</li><li class="sub-item"><span class="recite-pt-lead">前尿道损伤（多为骑跨伤致球部损伤）：</span>典型表现为尿道口滴血、会阴阴囊蝶形血肿及尿外渗；辅助检查行<strong>逆行尿道造影</strong>明确部位程度。</li><li class="sub-item"><span class="recite-pt-lead">前尿道分级处理：</span>尿道挫伤及轻度裂伤试行轻柔留置导尿<strong> 1～2 周</strong>；导尿失败或完全断裂者急诊经会阴行尿道修补/端端吻合术；严重污染、血肿大或全身情况差者先行耻骨上膀胱造瘘并切开引流尿外渗，二期修复。</li><li class="sub-item"><span class="recite-pt-lead">后尿道损伤（多为骨盆骨折致膜部损伤）：</span>常伴休克、下腹痛、尿潴留、尿外渗至耻骨后/膀胱周围间隙；直肠指诊可触及直肠前血肿及<strong>前列腺尖端浮动</strong>（指套染血警惕合并直肠损伤），辅助检查选骨盆 X 线片及<strong>逆行尿道造影</strong>/膀胱造影。</li><li class="sub-item"><span class="recite-pt-lead">后尿道处理原则：</span>严禁随意搬动并优先抗休克；损伤重者不宜强行导尿，首选局麻下<strong>耻骨上高位膀胱穿刺造瘘</strong>（<strong>3 个月</strong>后二期行尿道瘢痕切除吻合术），部分条件允许者可行<strong>尿道会师复位术</strong>；合并直肠损伤应早期修补并必要时暂时性结肠造瘘。</li><li class="sub-item"><span class="recite-pt-lead">术后共同随访：</span>拔管后定期行<strong>尿道扩张术</strong>以预防瘢痕性尿道狭窄。</li></ul>
+</div>
+
 <p>尿道损伤是<strong>泌尿系统最常见的损伤</strong>。男性尿道以<strong>尿生殖膈</strong>为界，分为前尿道（阴茎部、球部）与后尿道（膜部、前列腺部），二者致伤机制、尿外渗解剖界限与临床处置截然不同。</p>
 <div class="table-wrap"><table>
   <thead>
@@ -9134,7 +9765,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
         <span class="stat-chip">精华二创版 · 零废话知识主干</span>
         <span class="stat-chip">9 个主干模块</span>
         <span class="stat-chip">10 幅精选医学插图</span>
-        <span class="stat-chip">融合天天师兄脉络与串讲</span>
+        <span class="stat-chip">【背诵】历年大题/名解 1 题</span>
       </div>
     </section>
           <article class="reading-card">
@@ -9335,7 +9966,18 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
 <figure class="study-fig"><div class="fig-img-wrap"><img src="assets/figures/13/fig_04_tension_pneumothorax_needle.png" style="max-height:306px;" alt="张力性气胸紧急穿刺排气减压示意图（患侧锁骨中线第2肋间粗针头穿刺排气）" loading="lazy"></div><figcaption><span class="fig-pill">图 13-4</span><span class="fig-cap-text">张力性气胸紧急穿刺排气减压示意图（患侧锁骨中线第2肋间粗针头穿刺排气）</span><span class="fig-src">来源：教师课件《胸部损伤》</span></figcaption></figure>
 
 <div class="callout-trap"><strong>【高频考坑】纵隔扑动 vs 纵隔移位：</strong>只有<strong>连枷胸</strong>与<strong>开放性气胸</strong>因双侧胸内压随呼吸周期性变化而发生<strong>纵隔扑动</strong>（且开放性气胸教材标准表述为“吸气移向健侧，呼气移向患侧”）；<strong>张力性气胸</strong>与<strong>大量血胸</strong>压力单向持续增高，仅引起<strong>纵隔向健侧移位</strong>，不发生扑动。</div>
-<h2 id="ch13-sec-4">四、胸腔闭式引流术的原理、操作与拔管规范</h2>
+<h2 id="ch13-sec-4" data-has-recite="true">四、胸腔闭式引流术的原理、操作与拔管规范 <span class="recite-badge">【背诵】</span></h2>
+<div class="recite-box" id="recite-R36" data-recite="true" data-chapter="13">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">胸腔闭式引流术的主要适应证</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书494（2024真题简答）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item">中、大量气胸（肺压缩 &gt;<strong>30%</strong>）、开放性气胸封闭伤口后、张力性气胸穿刺减压后，以及经胸腔穿刺抽气后复发或肺不能复张的气胸。</li><li class="sub-item">中、大量血胸或血气胸（用于排血促肺复张并动态监测有无<strong>进行性血胸</strong>）。</li><li class="sub-item"><strong>脓胸（特别是急性脓胸积脓多、脓液黏稠或穿刺排脓不彻底者）及乳糜胸等大量胸腔积液。</strong></li><li class="sub-item"><strong>开胸手术后常规留置闭式引流</strong>，以排出胸膜腔残余积气积液、重建胸腔负压并监测术后胸内出血。</li></ul>
+</div>
+
 <ul>
   <li><div class="point-lead"><strong>五大临床适应证（第 10 版教材必背）</strong>：</div><ul class="sub-points"><li class="sub-item">① 中、大量闭合性气胸，开放性气胸，张力性气胸</li><li class="sub-item">② 经胸腔穿刺术后肺无法复张者</li><li class="sub-item">③ 需要机械通气或人工通气的气胸或血气胸者</li><li class="sub-item">④ 拔除胸腔引流管后气胸或血胸复发者</li><li class="sub-item">⑤ 开胸手术后。</li></ul></li>
   <li><strong>置管部位与解剖操作要点</strong>：
@@ -9635,6 +10277,162 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
           </article>
           <div class="chap-footer-nav">
             <button type="button" class="btn js-chap-jump" data-idx="11">← 上一章：泌尿总论、损伤与鉴别</button>
+            <button type="button" class="btn btn-primary js-chap-jump" data-idx="13">下一章：历年必背大题与名解【背诵】 →</button>
+          </div>
+        </section>
+        <section class="chapter-pane theme-coral" data-chapter="14" data-theme="coral" id="ch14">
+          <section class="hero-banner">
+      <div class="hero-pill">考前必背 · WMU21级大题 + 往届真题回忆</div>
+      <h1 class="hero-title">14 历年必背大题与名解补全【背诵】</h1>
+      <p class="hero-sub">全站 42 题一键直达快速索引表 + 跨章 6 题（消毒原则、无瘤技术、肿瘤治疗、氮质血症、小脑幕切迹疝、胸主动脉瘤）第10版教材精编</p>
+      <div class="hero-stats">
+        <span class="stat-chip">WMU21级问答大题 + 往届真题回忆</span>
+        <span class="stat-chip">全站 42 题一键直达总表</span>
+        <span class="stat-chip">跨章新增必背 6 题</span>
+        <span class="stat-chip">严格排除大纲自学与外科学（二）</span>
+      </div>
+    </section>
+          <article class="reading-card">
+            
+      <div class="note-body">
+        <h2 id="ch14-sec-1" data-has-recite="true">一、全站【背诵】大题与名解快速索引表（共 42 题） <span class="recite-badge">【背诵】</span></h2>
+<p data-recite="true">点击任意题目标题即可<strong>直接跳转</strong>至对应章节的【背诵】答题要点卡（自动切换章节并高亮定位）；搭配顶部<strong>「背诵遮罩」</strong>与<strong>「只看【背诵】」</strong>即可快速冲刺刷背。</p>
+<div class="table-wrap" data-recite="true">
+<table>
+  <thead><tr><th>序号</th><th>题型</th><th>必背大题 / 名解（点击直达）</th><th>所在章节</th><th>真题来源</th></tr></thead>
+  <tbody>
+<tr><td><strong>01</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R01" data-recite-target="recite-R01" data-chapter="01">等渗性脱水（名词解释）</a></td><td><span class="recite-chap-pill">01 体液与酸碱失调</span></td><td>★ 往届真题回忆</td></tr>
+<tr><td><strong>02</strong></td><td><span class="recite-type">病例分析</span></td><td><a class="recite-jump-link" href="#recite-R02" data-recite-target="recite-R02" data-chapter="01">高渗性脱水误用纯糖液转为低渗性脱水伴休克病例分析</a></td><td><span class="recite-chap-pill">01 体液与酸碱失调</span></td><td>WMU21级 + 往届回忆</td></tr>
+<tr><td><strong>03</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R03" data-recite-target="recite-R03" data-chapter="01">水中毒（名词解释）</a></td><td><span class="recite-chap-pill">01 体液与酸碱失调</span></td><td>★ 往届真题回忆</td></tr>
+<tr><td><strong>04</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R04" data-recite-target="recite-R04" data-chapter="01">低钾血症的定义、病因及临床表现</a></td><td><span class="recite-chap-pill">01 体液与酸碱失调</span></td><td>★ WMU21级 + 往届回忆</td></tr>
+<tr><td><strong>05</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R05" data-recite-target="recite-R05" data-chapter="01">简述低钾血症的治疗原则（静脉补钾原则）</a></td><td><span class="recite-chap-pill">01 体液与酸碱失调</span></td><td>★ WMU21级大题</td></tr>
+<tr><td><strong>06</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R06" data-recite-target="recite-R06" data-chapter="01">高钾血症的病因、临床表现、诊断要点及治疗原则</a></td><td><span class="recite-chap-pill">01 体液与酸碱失调</span></td><td>★ WMU21级大题</td></tr>
+<tr><td><strong>07</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R07" data-recite-target="recite-R07" data-chapter="01">人体维持体液酸碱平衡的机制</a></td><td><span class="recite-chap-pill">01 体液与酸碱失调</span></td><td>★ WMU21级大题</td></tr>
+<tr><td><strong>08</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R08" data-recite-target="recite-R08" data-chapter="01">代谢性酸中毒（名词解释）</a></td><td><span class="recite-chap-pill">01 体液与酸碱失调</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>09</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R09" data-recite-target="recite-R09" data-chapter="01">代谢性碱中毒（名词解释）</a></td><td><span class="recite-chap-pill">01 体液与酸碱失调</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>10</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R10" data-recite-target="recite-R10" data-chapter="01">什么是反常性酸性尿？</a></td><td><span class="recite-chap-pill">01 体液与酸碱失调</span></td><td>★ WMU21级大题</td></tr>
+<tr><td><strong>11</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R11" data-recite-target="recite-R11" data-chapter="01">临床上处理水、电解质及酸碱失调的基本原则</a></td><td><span class="recite-chap-pill">01 体液与酸碱失调</span></td><td>★ WMU21级大题</td></tr>
+<tr><td><strong>12</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R12" data-recite-target="recite-R12" data-chapter="02">有效血容量 / 有效循环血量（名词解释）</a></td><td><span class="recite-chap-pill">02 外科休克</span></td><td>★ 往届真题回忆</td></tr>
+<tr><td><strong>13</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R13" data-recite-target="recite-R13" data-chapter="02">多器官功能障碍综合征（MODS）（名词解释）</a></td><td><span class="recite-chap-pill">02 外科休克</span></td><td>★ 往届真题回忆</td></tr>
+<tr><td><strong>14</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R14" data-recite-target="recite-R14" data-chapter="02">简述休克的定义及临床表现</a></td><td><span class="recite-chap-pill">02 外科休克</span></td><td>★ WMU21级 + 往届回忆</td></tr>
+<tr><td><strong>15</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R15" data-recite-target="recite-R15" data-chapter="02">中心静脉压（CVP）（名词解释）</a></td><td><span class="recite-chap-pill">02 外科休克</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>16</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R16" data-recite-target="recite-R16" data-chapter="02">简述外科休克的一般治疗原则</a></td><td><span class="recite-chap-pill">02 外科休克</span></td><td>★ WMU21级大题</td></tr>
+<tr><td><strong>17</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R17" data-recite-target="recite-R17" data-chapter="02">低血容量性休克（名词解释）</a></td><td><span class="recite-chap-pill">02 外科休克</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>18</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R18" data-recite-target="recite-R18" data-chapter="02">补液试验的定义、操作与临床意义</a></td><td><span class="recite-chap-pill">02 外科休克</span></td><td>★ 往届真题回忆</td></tr>
+<tr><td><strong>19</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R19" data-recite-target="recite-R19" data-chapter="02">冷休克与暖休克（低动力型 vs 高动力型）（名词解释）</a></td><td><span class="recite-chap-pill">02 外科休克</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>20</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R20" data-recite-target="recite-R20" data-chapter="02">简述感染性休克的治疗原则（含 1 小时集束化治疗）</a></td><td><span class="recite-chap-pill">02 外科休克</span></td><td>★ WMU21级大题</td></tr>
+<tr><td><strong>21</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R21" data-recite-target="recite-R21" data-chapter="04">开放性损伤（名词解释）</a></td><td><span class="recite-chap-pill">04 创伤</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>22</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R22" data-recite-target="recite-R22" data-chapter="05">烧伤的治疗原则</a></td><td><span class="recite-chap-pill">05 烧伤</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>23</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R23" data-recite-target="recite-R23" data-chapter="06">最低肺泡有效浓度（MAC）（名词解释）</a></td><td><span class="recite-chap-pill">06 麻醉与重症监测</span></td><td>★ 往届真题回忆</td></tr>
+<tr><td><strong>24</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R24" data-recite-target="recite-R24" data-chapter="06">全身麻醉（名词解释）</a></td><td><span class="recite-chap-pill">06 麻醉与重症监测</span></td><td>★ 往届真题回忆</td></tr>
+<tr><td><strong>25</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R25" data-recite-target="recite-R25" data-chapter="06">复合麻醉（名词解释）</a></td><td><span class="recite-chap-pill">06 麻醉与重症监测</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>26</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R26" data-recite-target="recite-R26" data-chapter="06">表面麻醉（名词解释）</a></td><td><span class="recite-chap-pill">06 麻醉与重症监测</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>27</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R27" data-recite-target="recite-R27" data-chapter="06">全脊髓麻醉（名词解释）</a></td><td><span class="recite-chap-pill">06 麻醉与重症监测</span></td><td>★ 往届真题回忆</td></tr>
+<tr><td><strong>28</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R28" data-recite-target="recite-R28" data-chapter="06">重症监测治疗病房（ICU）（名词解释）</a></td><td><span class="recite-chap-pill">06 麻醉与重症监测</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>29</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R29" data-recite-target="recite-R29" data-chapter="07">甲状腺危象（名词解释）</a></td><td><span class="recite-chap-pill">07 颈部疾病</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>30</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R30" data-recite-target="recite-R30" data-chapter="07">常见颈部肿块的分类与鉴别思路</a></td><td><span class="recite-chap-pill">07 颈部疾病</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>31</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R31" data-recite-target="recite-R31" data-chapter="08">前哨淋巴结（名词解释）</a></td><td><span class="recite-chap-pill">08 乳房疾病</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>32</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R32" data-recite-target="recite-R32" data-chapter="09">肾自截（名词解释）</a></td><td><span class="recite-chap-pill">09 泌尿男生殖感染</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>33</strong></td><td><span class="recite-type">病例分析</span></td><td><a class="recite-jump-link" href="#recite-R33" data-recite-target="recite-R33" data-chapter="10">右侧输尿管结石的诊断、检查与治疗</a></td><td><span class="recite-chap-pill">10 前列腺增生与结石</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>34</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R34" data-recite-target="recite-R34" data-chapter="12">血尿的鉴别诊断（定位与病因思路）</a></td><td><span class="recite-chap-pill">12 泌尿总论、损伤与鉴别</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>35</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R35" data-recite-target="recite-R35" data-chapter="12">尿道损伤的诊断、辅助检查与治疗原则（前/后尿道对比）</a></td><td><span class="recite-chap-pill">12 泌尿总论、损伤与鉴别</span></td><td>★ 往届真题回忆</td></tr>
+<tr><td><strong>36</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R36" data-recite-target="recite-R36" data-chapter="13">胸腔闭式引流术的主要适应证</a></td><td><span class="recite-chap-pill">13 胸部损伤与胸膜疾病</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>37</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R37" data-recite-target="recite-R37" data-chapter="14">围手术期外科手术区域消毒原则</a></td><td><span class="recite-chap-pill">14 历年必背大题与名解【背诵】</span></td><td>★ WMU21级 + 往届回忆</td></tr>
+<tr><td><strong>38</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R38" data-recite-target="recite-R38" data-chapter="14">无瘤技术原则（名词解释）</a></td><td><span class="recite-chap-pill">14 历年必背大题与名解【背诵】</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>39</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R39" data-recite-target="recite-R39" data-chapter="14">恶性肿瘤的主要治疗方式及分期选择原则</a></td><td><span class="recite-chap-pill">14 历年必背大题与名解【背诵】</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>40</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R40" data-recite-target="recite-R40" data-chapter="14">氮质血症（名词解释）</a></td><td><span class="recite-chap-pill">14 历年必背大题与名解【背诵】</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>41</strong></td><td><span class="recite-type">问答/简答</span></td><td><a class="recite-jump-link" href="#recite-R41" data-recite-target="recite-R41" data-chapter="14">小脑幕切迹疝的定义和临床表现</a></td><td><span class="recite-chap-pill">14 历年必背大题与名解【背诵】</span></td><td>往届真题回忆</td></tr>
+<tr><td><strong>42</strong></td><td><span class="recite-type">名词解释</span></td><td><a class="recite-jump-link" href="#recite-R42" data-recite-target="recite-R42" data-chapter="14">胸主动脉瘤（名词解释）</a></td><td><span class="recite-chap-pill">14 历年必背大题与名解【背诵】</span></td><td>往届真题回忆</td></tr>
+  </tbody>
+</table>
+</div>
+<h2 id="ch14-sec-2" data-has-recite="true">二、外科无菌术与手术区域消毒原则（外总实验课必考） <span class="recite-badge">【背诵】</span></h2>
+
+
+<div class="recite-box" id="recite-R37" data-recite="true" data-chapter="14">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">围手术期外科手术区域消毒原则</span>
+    <span class="recite-src">★ WMU21级 + 往届回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：WMU21级问答大题 第1题（★） + 小红书494（2024真题简答）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">清洁切口方向原则：</span><strong>涂擦消毒剂应由手术区中心</strong>（切口处）向外周同心或环形涂擦，不留空白，共消毒 2～3 遍，后一遍范围不超出前一遍。</li><li class="sub-item"><span class="recite-pt-lead">感染/污染切口方向原则：</span><strong>如为感染伤口、脓肿或会阴、肛门、造口区手术</strong>，则应由手术区外周向中央感染处或肛门会阴处涂擦。</li><li class="sub-item"><span class="recite-pt-lead">禁止返擦原则：</span><strong>已经接触边缘或污染部位的消毒纱布/海绵钳</strong>，严禁再返擦已消毒的清洁中心区。</li><li class="sub-item"><span class="recite-pt-lead">消毒范围标准：</span>手术区皮肤消毒范围必须至少包括手术切口周围<strong> 15 cm</strong> 以上的区域；若术中切口有延长可能，应相应扩大消毒范围。</li><li class="sub-item"><span class="recite-pt-lead">皮肤黏膜与特殊部位注意：</span>面部、口腔、会阴、婴幼儿及植皮供区忌用高浓度碘酊或刺激性乙醇，宜选用<strong>碘伏</strong>等温和消毒剂；消毒后须铺设四层及以上无菌巾（先铺相对不洁区，最后铺近操作者侧，铺好后仅可向外不可向内移动）。</li></ul>
+</div>
+
+<h2 id="ch14-sec-3" data-has-recite="true">三、肿瘤外科学核心考点（无瘤原则与综合治疗） <span class="recite-badge">【背诵】</span></h2>
+
+
+<div class="recite-box" id="recite-R38" data-recite="true" data-chapter="14">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">无瘤技术原则（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书476（名解回忆，按第10版教材第十一章校准）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span>指在恶性肿瘤外科手术全过程中，为防止癌细胞脱落、局部种植及经血道/淋巴道播散转移而采取的一系列操作规范，核心是<strong>“不接触（no-touch）”</strong>肿瘤本身及局部转移灶。</li><li class="sub-item"><span class="recite-pt-lead">肿瘤外科三大基本原则配合：</span><strong>不切割原则</strong>（不直接切割癌组织，由四周正常组织向中央解剖）、<strong>整块切除原则</strong>（原发灶与区域淋巴结连续整块切除）、<strong>无瘤技术原则</strong>。</li><li class="sub-item"><span class="recite-pt-lead">关键术中举措：</span><strong>先结扎回流静脉再处理动脉、尽量减少挤压瘤体、使用无菌保护套隔离切</strong>口、肿瘤切除后更换器械手套并用蒸馏水/生理盐水充分冲洗创面。</li></ul>
+</div>
+
+
+<div class="recite-box" id="recite-R39" data-recite="true" data-chapter="14">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">恶性肿瘤的主要治疗方式及分期选择原则</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书476（大题回忆，按第10版教材第十一章校准）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">外科手术治疗：</span><strong>大多数早期和较早期实体瘤首选方法</strong>，按目的分为预防性手术、诊断性手术、根治性手术（含扩大根治与功能保全根治）和姑息性手术。</li><li class="sub-item"><span class="recite-pt-lead">化学治疗：</span><strong>按目的分为根治性化疗、辅助化疗</strong>（术后清微转移）、新辅助化疗（术前降期保功能）和姑息性化疗；按途径分为全身化疗与局部化疗。</li><li class="sub-item"><span class="recite-pt-lead">分子靶向治疗（第 10 版重点更新）：</span>分为小分子靶向药（如酪氨酸激酶抑制剂 TKI，多口服）与抗体类药物（单抗、双抗及抗体-药物偶联物 <strong>ADC</strong>，如抗 HER2、抗 EGFR、抗 VEGF）。</li><li class="sub-item"><span class="recite-pt-lead">肿瘤免疫治疗（第 10 版重点更新）：</span>通过重新启动抗肿瘤免疫应答清除肿瘤，代表为免疫检查点抑制剂（<strong>PD-1/PD-L1</strong>、CTLA-4 单抗）与过继细胞治疗（如 <strong>CAR-T</strong>）。</li><li class="sub-item"><span class="recite-pt-lead">放射治疗与其他手段：</span><strong>根治性/辅助/新辅助/姑息性放疗</strong>，以及内分泌治疗（如乳腺癌、前列腺癌）、介入治疗与中医中药支持治疗。</li><li class="sub-item"><span class="recite-pt-lead">MDT 分期分层选择原则：</span><strong>Ⅰ 期以手术为主</strong>；Ⅱ 期以局部治疗（手术或放疗）为主辅以有效全身化疗；Ⅲ 期采取多学科综合治疗（术前/术中/术后放化疗等）；Ⅳ 期以全身系统治疗为主辅以局部对症支持。</li></ul>
+</div>
+
+<h2 id="ch14-sec-4" data-has-recite="true">四、急性肾衰竭与重症监测补充（第十七章） <span class="recite-badge">【背诵】</span></h2>
+
+
+<div class="recite-box" id="recite-R40" data-recite="true" data-chapter="14">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">氮质血症（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书476（名解回忆，第10版教材第十七章急性肾衰竭）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span>由于<strong>肾小球滤过率（GFR）</strong>显著降低，体内蛋白质代谢产物不能经肾脏充分排泄，导致含氮废物（主要为血尿素氮 BUN 和血肌酐 Cr）在血液中异常积聚的病理状态。</li><li class="sub-item"><span class="recite-pt-lead">临床演变：</span>在急性肾衰竭少尿期或非少尿期呈进行性加重，若合并发热、感染或创伤致高分解代谢则升高更快；继续蓄积酚、胍等毒性物质最终发展为<strong>尿毒症</strong>（恶心呕吐、烦躁、意识模糊乃至昏迷）。</li></ul>
+</div>
+
+<h2 id="ch14-sec-5" data-has-recite="true">五、神经外科核心考点（颅内压增高与脑疝） <span class="recite-badge">【背诵】</span></h2>
+
+
+<div class="recite-box" id="recite-R41" data-recite="true" data-chapter="14">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">问答/简答</span>
+    <span class="recite-title">小脑幕切迹疝的定义和临床表现</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书494（2024真题简答，已规范原图“小脑切迹幕疝”表述）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">定义（又称颞叶钩回疝）：</span><strong>幕上占位或急性颅内压增高时</strong>，颞叶海马回、钩回经小脑幕切迹被挤入幕下，压迫中脑脑干、同侧动眼神经及大脑后动脉所引起的危急综合征。</li><li class="sub-item"><span class="recite-pt-lead">颅内压增高表现：</span><strong>进行性剧烈头痛、与进食无关的频繁呕吐伴烦躁不安</strong>（急性脑疝可无视乳头水肿）。</li><li class="sub-item"><span class="recite-pt-lead">瞳孔改变（最具定位意义）：</span>初期患侧动眼神经受刺激致患侧瞳孔短暂缩小、对光反射迟钝；进展期动眼神经麻痹致<strong>患侧瞳孔散大</strong>、直接与间接对光反射消失伴上睑下垂与眼球外斜；晚期脑干缺血累及动眼神经核则<strong>双侧瞳孔散大固定</strong>（濒死信号）。</li><li class="sub-item"><span class="recite-pt-lead">运动障碍：</span>压迫同侧大脑脚致病变<strong>对侧肢体肌力减弱或偏瘫</strong>、病理征阳性；脑干严重受损时出现<strong>去脑强直</strong>。</li><li class="sub-item"><span class="recite-pt-lead">意识障碍：</span>脑干网状上行激活系统受累，病人由嗜睡、浅昏迷迅速进展至<strong>深昏迷</strong>（出现早于枕骨大孔疝）。</li><li class="sub-item"><span class="recite-pt-lead">生命体征紊乱：</span>脑干生命中枢受损表现为心率减慢或心律不齐、血压波动、呼吸不规则、高热（&gt;<strong>41℃</strong>）或体温不升，最终呼吸循环衰竭死亡。</li></ul>
+</div>
+
+<h2 id="ch14-sec-6" data-has-recite="true">六、主动脉疾病核心考点（第三十三章） <span class="recite-badge">【背诵】</span></h2>
+
+
+<div class="recite-box" id="recite-R42" data-recite="true" data-chapter="14">
+  <div class="recite-head">
+    <span class="recite-badge">【背诵】</span>
+    <span class="recite-type">名词解释</span>
+    <span class="recite-title">胸主动脉瘤（名词解释）</span>
+    <span class="recite-src">往届真题回忆</span>
+  </div>
+  <div class="recite-subsrc">真题出处：小红书494（2024真题名解，第10版教材第三十三章）</div>
+  <ul class="sub-points sub-dotted"><li class="sub-item"><span class="recite-pt-lead">核心定义：</span>由遗传（如马方综合征）、退行性变、动脉粥样硬化、炎症、感染或外伤等原因造成胸主动脉壁正常结构（中层弹性纤维）损害，在血流压力作用下胸主动脉发生局部或弥漫性扩张或膨出，直径达到正常主动脉直径<strong> 1.5 倍</strong>以上者，称为胸主动脉瘤。</li><li class="sub-item"><span class="recite-pt-lead">解剖与病理分型：</span>按部位分为主动脉根部及升主动脉瘤、主动脉弓部动脉瘤、胸降主动脉瘤；按瘤壁结构分为<strong>真性动脉瘤</strong>（具动脉全层）与<strong>假性动脉瘤</strong>（仅由外膜、周围粘连组织和附壁血栓构成）。</li><li class="sub-item"><span class="recite-pt-lead">主要风险与表现：</span>遵循 <strong>Laplace 定律</strong>（T = P × r）呈不可逆扩大，可压迫气管/食管/上腔静脉/喉返神经（声音嘶哑）或引起主动脉瓣关闭不全，最大致命风险为<strong>瘤体破裂大出血</strong>。</li></ul>
+</div>
+
+      </div>
+      
+          </article>
+          <div class="chap-footer-nav">
+            <button type="button" class="btn js-chap-jump" data-idx="12">← 上一章：胸部损伤与胸膜疾病</button>
             <span></span>
           </div>
         </section>
@@ -10027,15 +10825,68 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   if (btnPrevHit) btnPrevHit.addEventListener('click', () => jumpToHit(curHit - 1));
   if (btnNextHit) btnNextHit.addEventListener('click', () => jumpToHit(curHit + 1));
 
-  // --- Initial Route (Honor #chXX hash if present) ---
+  // --- 「只看【背诵】」 Sprint Mode Toggle ---
+  const btnReciteOnly = document.getElementById('btn-recite-only');
+  if (btnReciteOnly) {
+    btnReciteOnly.addEventListener('click', () => {
+      const on = document.body.classList.toggle('recite-only-mode');
+      btnReciteOnly.classList.toggle('active', on);
+      btnReciteOnly.textContent = on ? '只看【背诵】：开' : '只看【背诵】：关';
+      btnReciteOnly.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  // --- Chapter 14 Master Index -> Direct Jump to Any 【背诵】 Card ---
+  function jumpToReciteCard(targetId, chapNum) {
+    if (chapNum) {
+      const chapIdx = panes.findIndex(p => p.dataset.chapter === chapNum);
+      if (chapIdx !== -1 && (chapIdx !== activeIdx || !viewAll)) {
+        setActiveChapter(chapIdx, { scrollToTop: false, collapseOthers: true, skipHash: true });
+      }
+    }
+    const card = document.getElementById(targetId);
+    if (card) {
+      setTimeout(() => {
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        card.classList.remove('recite-flash');
+        void card.offsetWidth;
+        card.classList.add('recite-flash');
+        setTimeout(() => card.classList.remove('recite-flash'), 1800);
+      }, 40);
+    }
+  }
+  document.querySelectorAll('.recite-jump-link').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      jumpToReciteCard(a.dataset.reciteTarget, a.dataset.chapter);
+      if (isDrawerMode()) closeDrawer();
+    });
+  });
+
+  // --- Initial Route (Honor #chXX or #recite-RXX hash if present) ---
   renderProgress();
   let initIdx = 0;
-  const hMatch = (window.location.hash || '').match(/^#ch(\d{2})/);
-  if (hMatch) {
-    const found = panes.findIndex(p => p.dataset.chapter === hMatch[1]);
-    if (found !== -1) initIdx = found;
+  const rawHash = window.location.hash || '';
+  const rMatch = rawHash.match(/^#(recite-R\d+)$/);
+  const hMatch = rawHash.match(/^#ch(\d{2})/);
+  if (rMatch) {
+    const rEl = document.getElementById(rMatch[1]);
+    if (rEl) {
+      const rChap = rEl.dataset.chapter;
+      const found = panes.findIndex(p => p.dataset.chapter === rChap);
+      if (found !== -1) initIdx = found;
+      setActiveChapter(initIdx, { scrollToTop: false, collapseOthers: true, skipHash: true, instant: true });
+      jumpToReciteCard(rMatch[1], rChap);
+    } else {
+      setActiveChapter(0, { scrollToTop: false, collapseOthers: true, skipHash: true, instant: true });
+    }
+  } else {
+    if (hMatch) {
+      const found = panes.findIndex(p => p.dataset.chapter === hMatch[1]);
+      if (found !== -1) initIdx = found;
+    }
+    setActiveChapter(initIdx, { scrollToTop: false, collapseOthers: true, skipHash: true, instant: true });
   }
-  setActiveChapter(initIdx, { scrollToTop: false, collapseOthers: true, skipHash: true, instant: true });
 })();
 </script>
 </body>

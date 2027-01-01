@@ -13,7 +13,8 @@
   --ink-strong: #0F172A;
   --ink-muted: #64748B;
   --border-subtle: #E2E8F0;
-  --sidebar-w: 312px;
+  --sidebar-w: 280px;
+  --topbar-h: 52px;
   --accent: #0EA5E9;
   --accent-dark: #0369A1;
   --accent-soft: #E0F2FE;
@@ -120,6 +121,7 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
+  overflow-x: clip;
   font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", -apple-system, sans-serif;
   font-size: 15.5px;
   line-height: 1.78;
@@ -137,23 +139,35 @@ body {
 .topbar {
   position: sticky;
   top: 0;
-  z-index: 100;
+  z-index: 960;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
-  padding: 9px 18px;
-  background: rgba(255, 253, 247, 0.94);
+  gap: 6px 10px;
+  padding: 7px 14px;
+  background: rgba(255, 253, 247, 0.95);
   backdrop-filter: blur(12px);
   border-bottom: 1.5px solid var(--border-accent);
-  box-shadow: 0 2px 14px rgba(15, 23, 42, 0.045);
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.045);
   flex-wrap: wrap;
 }
 .topbar-left, .topbar-right {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   flex-wrap: wrap;
+  min-width: 0;
+}
+.btn-sidebar-toggle {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  border-color: var(--accent);
+  font-weight: 700;
+}
+.btn-sidebar-toggle:hover {
+  background: var(--accent);
+  color: #FFFFFF;
+  border-color: var(--accent);
 }
 .brand-pill {
   display: inline-flex;
@@ -270,44 +284,99 @@ body {
 }
 .search-nav-btn:hover { background: var(--accent); color: #FFFFFF; }
 
-/* App Layout: Two-Level Sticky Sidebar + Content Column */
+/* App Layout: Collapsible Left Sidebar + Content Column */
 .layout {
   display: flex;
   max-width: 1460px;
   margin: 0 auto;
-  padding: 18px 20px 56px 20px;
-  gap: 22px;
+  padding: 16px 18px 56px 18px;
+  gap: 20px;
   align-items: flex-start;
+  transition: gap 0.25s cubic-bezier(.22,1,.36,1);
+}
+.sidebar-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 940;
+  background: rgba(15, 23, 42, 0.36);
+  backdrop-filter: blur(2px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.24s ease;
 }
 .sidebar {
   width: var(--sidebar-w);
   flex-shrink: 0;
   position: sticky;
-  top: 64px;
-  max-height: calc(100vh - 80px);
+  top: calc(var(--topbar-h, 52px) + 12px);
+  max-height: calc(100vh - var(--topbar-h, 52px) - 24px);
   display: flex;
   flex-direction: column;
-  background: rgba(255, 255, 255, 0.95);
+  background: rgba(255, 255, 255, 0.97);
   border: 1.5px solid var(--border-accent);
   border-radius: 18px;
   box-shadow: 0 6px 24px rgba(15, 23, 42, 0.055);
   overflow: hidden;
+  transition: width 0.25s cubic-bezier(.22,1,.36,1), opacity 0.2s ease, transform 0.25s cubic-bezier(.22,1,.36,1), border-width 0.2s ease;
 }
-body.sidebar-collapsed .sidebar { display: none; }
+@media (min-width: 1100px) {
+  body.sidebar-collapsed .layout { gap: 0; }
+  body.sidebar-collapsed .sidebar {
+    width: 0;
+    min-width: 0;
+    opacity: 0;
+    transform: translateX(-16px);
+    border-width: 0;
+    pointer-events: none;
+    box-shadow: none;
+  }
+}
 
 .sidebar-head {
-  padding: 12px 13px 10px 13px;
+  padding: 11px 12px 10px 12px;
   background: var(--accent-tint);
   border-bottom: 1px solid var(--border-accent);
+  flex-shrink: 0;
+}
+.sidebar-head-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.sidebar-close-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid var(--border-accent);
+  background: #FFFFFF;
+  color: var(--ink-muted);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+}
+.sidebar-close-btn:hover {
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  border-color: var(--accent);
 }
 .progress-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-size: 12.2px;
+  gap: 6px;
+  font-size: 12px;
   font-weight: 700;
   color: var(--accent-dark);
-  margin-bottom: 6px;
+  flex: 1;
+  min-width: 0;
 }
 .progress-track {
   width: 100%;
@@ -883,14 +952,70 @@ mark.search-hl.current {
 }
 body.view-all-mode .chap-footer-nav { display: none; }
 
-@media (max-width: 980px) {
-  .layout { flex-direction: column; padding: 14px; }
-  .sidebar { position: static; width: 100%; max-height: 340px; }
-  .reading-card { padding: 20px 16px; }
+@media (max-width: 1099px) {
+  .layout {
+    display: block;
+    padding: 12px 12px 48px 12px;
+  }
+  .main-col {
+    width: 100%;
+    max-width: 100%;
+  }
+  .sidebar {
+    position: fixed;
+    top: var(--topbar-h, 52px);
+    left: 0;
+    bottom: 0;
+    width: min(300px, 84vw);
+    max-height: none;
+    height: calc(100vh - var(--topbar-h, 52px));
+    z-index: 950;
+    border-radius: 0 18px 18px 0;
+    border-left: none;
+    box-shadow: 12px 0 36px rgba(15, 23, 42, 0.18);
+    transform: translateX(-105%);
+    transition: transform 0.25s cubic-bezier(.22,1,.36,1);
+    opacity: 1;
+    pointer-events: auto;
+  }
+  body.sidebar-drawer-open .sidebar {
+    transform: translateX(0);
+  }
+  body.sidebar-drawer-open .sidebar-backdrop {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  body.sidebar-drawer-open {
+    overflow: hidden;
+  }
+  .reading-card { padding: 18px 15px 26px 15px; border-radius: 16px; }
+  .hero-banner { padding: 18px 18px 16px 18px; border-radius: 16px; }
+  .hero-title { font-size: 22px; }
+}
+@media (max-width: 860px) {
+  .brand-pill { display: none; }
+  .topbar { padding: 6px 10px; gap: 5px 6px; }
+  .btn { padding: 4.5px 9px; font-size: 12px; }
+  .mode-btn { padding: 3px 9px; font-size: 11.8px; }
+  .search-box { padding: 2px 8px; }
+  .search-box input { width: 110px; font-size: 12px; }
+}
+@media (max-width: 520px) {
+  .topbar { padding: 6px 8px; gap: 4px 5px; }
+  .topbar-left, .topbar-right { gap: 4px; }
+  .btn { padding: 4px 7.5px; font-size: 11.5px; }
+  .mode-btn { padding: 3px 7.5px; font-size: 11.2px; }
+  .search-box input { width: 84px; font-size: 11.5px; }
+  .search-count { min-width: 28px; font-size: 11px; }
+  .layout { padding: 10px 8px 40px 8px; }
+  .reading-card { padding: 15px 12px 22px 12px; }
+  .hero-banner { padding: 16px 14px 14px 14px; }
+  .hero-title { font-size: 19.5px; }
+  .ttsx-card { padding: 14px 14px; }
 }
 @media print {
   body { background: #FFFFFF !important; font-size: 10.5pt; line-height: 1.55; }
-  .topbar, .sidebar, .chap-footer-nav, .lightbox { display: none !important; }
+  .topbar, .sidebar, .sidebar-backdrop, .chap-footer-nav, .lightbox { display: none !important; }
   .layout { display: block; padding: 0; max-width: 100%; }
   .main-col { max-width: 100%; }
   .reading-card { box-shadow: none; border: none; padding: 0; }
@@ -937,12 +1062,12 @@ body.view-all-mode .chap-footer-nav { display: none; }
 <body data-theme="sky">
 <header class="topbar">
   <div class="topbar-left">
+    <button id="btn-toggle-sidebar" class="btn btn-sidebar-toggle" type="button" aria-label="展开或收起目录" aria-expanded="true">☰ 目录</button>
     <span class="brand-pill">外科学（一）· 精华二创全13讲</span>
     <div class="mode-switch" role="group" aria-label="阅读模式">
       <button id="btn-mode-single" class="mode-btn active" type="button">按章阅读</button>
       <button id="btn-mode-all" class="mode-btn" type="button">全书连读</button>
     </div>
-    <button id="btn-toggle-sidebar" class="btn" type="button">收起目录</button>
     <button id="btn-cloze" class="btn btn-cloze" type="button">背诵遮罩：关</button>
     <button id="btn-reveal-all" class="btn" type="button" style="display:none;">全部显示</button>
   </div>
@@ -958,12 +1083,17 @@ body.view-all-mode .chap-footer-nav { display: none; }
   </div>
 </header>
 
+<div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
 <div class="layout">
   <aside class="sidebar" aria-label="全书章节导航">
     <div class="sidebar-head">
-      <div class="progress-row">
-        <span id="progress-text">已复习 0 / 13 章</span>
-        <span>125 节 · 135 图</span>
+      <div class="sidebar-head-top">
+        <div class="progress-row">
+          <span id="progress-text">已复习 0 / 13 章</span>
+          <span>125 节 · 135 图</span>
+        </div>
+        <button id="btn-close-sidebar" class="sidebar-close-btn" type="button" title="收起目录" aria-label="收起目录">×</button>
       </div>
       <div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div>
       <input id="toc-filter" class="toc-filter" type="search" placeholder="筛选章节或小节标题…">
@@ -9519,6 +9649,9 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   const btnModeSingle = document.getElementById('btn-mode-single');
   const btnModeAll = document.getElementById('btn-mode-all');
   const btnSidebar = document.getElementById('btn-toggle-sidebar');
+  const btnCloseSidebar = document.getElementById('btn-close-sidebar');
+  const sidebarBackdrop = document.getElementById('sidebar-backdrop');
+  const topbarEl = document.querySelector('.topbar');
   const tocFilter = document.getElementById('toc-filter');
   const progressText = document.getElementById('progress-text');
   const progressFill = document.getElementById('progress-fill');
@@ -9621,6 +9754,7 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
         tocLinks.forEach(l => l.classList.remove('active'));
         a.classList.add('active');
       }
+      if (isDrawerMode()) closeDrawer();
     });
   });
 
@@ -9650,13 +9784,81 @@ pH = 6.1 + log <span class="frac"><span class="num">[HCO<sub>3</sub><sup>−</su
   if (btnModeSingle) btnModeSingle.addEventListener('click', () => setViewMode(false));
   if (btnModeAll) btnModeAll.addEventListener('click', () => setViewMode(true));
 
-  // --- Sidebar Collapse & Filter ---
+  // --- Responsive Collapsible Left Sidebar & Drawer (< 1100px) ---
+  const SIDEBAR_PREF_KEY = 'wmu_surgery1_sidebar_collapsed_v1';
+  function isDrawerMode() { return window.innerWidth < 1100; }
+
+  function syncTopbarHeight() {
+    if (topbarEl) {
+      const h = Math.ceil(topbarEl.getBoundingClientRect().height);
+      if (h > 0) document.documentElement.style.setProperty('--topbar-h', h + 'px');
+    }
+  }
+
+  function updateSidebarToggleUI() {
+    if (!btnSidebar) return;
+    if (isDrawerMode()) {
+      const open = document.body.classList.contains('sidebar-drawer-open');
+      btnSidebar.textContent = open ? '✕ 关闭目录' : '☰ 目录';
+      btnSidebar.setAttribute('aria-expanded', open ? 'true' : 'false');
+    } else {
+      const collapsed = document.body.classList.contains('sidebar-collapsed');
+      btnSidebar.textContent = collapsed ? '☰ 展开目录' : '☰ 收起目录';
+      btnSidebar.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+    }
+  }
+
+  function closeDrawer() {
+    document.body.classList.remove('sidebar-drawer-open');
+    updateSidebarToggleUI();
+  }
+
+  try {
+    if (localStorage.getItem(SIDEBAR_PREF_KEY) === '1') {
+      document.body.classList.add('sidebar-collapsed');
+    }
+  } catch (e) {}
+
   if (btnSidebar) {
     btnSidebar.addEventListener('click', () => {
-      document.body.classList.toggle('sidebar-collapsed');
-      btnSidebar.textContent = document.body.classList.contains('sidebar-collapsed') ? '展开目录' : '收起目录';
+      syncTopbarHeight();
+      if (isDrawerMode()) {
+        document.body.classList.toggle('sidebar-drawer-open');
+      } else {
+        const collapsed = document.body.classList.toggle('sidebar-collapsed');
+        try { localStorage.setItem(SIDEBAR_PREF_KEY, collapsed ? '1' : '0'); } catch (e) {}
+      }
+      updateSidebarToggleUI();
     });
   }
+  if (btnCloseSidebar) {
+    btnCloseSidebar.addEventListener('click', () => {
+      if (isDrawerMode()) {
+        closeDrawer();
+      } else {
+        document.body.classList.add('sidebar-collapsed');
+        try { localStorage.setItem(SIDEBAR_PREF_KEY, '1'); } catch (e) {}
+        updateSidebarToggleUI();
+      }
+    });
+  }
+  if (sidebarBackdrop) {
+    sidebarBackdrop.addEventListener('click', closeDrawer);
+  }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && document.body.classList.contains('sidebar-drawer-open')) {
+      closeDrawer();
+    }
+  });
+  window.addEventListener('resize', () => {
+    syncTopbarHeight();
+    if (!isDrawerMode() && document.body.classList.contains('sidebar-drawer-open')) {
+      document.body.classList.remove('sidebar-drawer-open');
+    }
+    updateSidebarToggleUI();
+  });
+  syncTopbarHeight();
+  updateSidebarToggleUI();
 
   if (tocFilter) {
     tocFilter.addEventListener('input', () => {
